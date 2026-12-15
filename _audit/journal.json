@@ -70,7 +70,7 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-12-15T01:25:25+01:00",
-          "fin": "",
+          "fin": "2026-12-15T01:25:52+01:00",
           "horloge": true
         },
         {
@@ -100,6 +100,13 @@
           "debut": "2026-12-14T23:55:47+01:00",
           "fin": "2026-12-15T00:20:37+01:00",
           "horloge": true
+        },
+        {
+          "etape": "audit complet de la version validée",
+          "budget": 40,
+          "debut": "2026-12-15T01:49:28+01:00",
+          "fin": "2026-12-15T02:23:48+01:00",
+          "horloge": true
         }
       ],
       "attentes": [
@@ -123,8 +130,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 1,
-        "passes": 9,
-        "minutesDePasses": 51,
+        "passes": 12,
+        "minutesDePasses": 76,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -264,6 +271,45 @@
             "minutes": 3,
             "echecs": 0,
             "aRegarder": 9,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261215-014929-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-15T01:49:29+01:00",
+            "fin": "2026-12-15T02:10:03+01:00",
+            "minutes": 20.6,
+            "echecs": 0,
+            "aRegarder": 16,
+            "statut": "INCOMPLET",
+            "parControle": {}
+          },
+          {
+            "id": "20261215-021342-complet-partiel",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "fichiers,films,bords",
+            "debut": "2026-12-15T02:13:42+01:00",
+            "fin": "2026-12-15T02:17:07+01:00",
+            "minutes": 3.4,
+            "echecs": 0,
+            "aRegarder": 2,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261215-021942-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/",
+            "etapes": "fichiers,mesures",
+            "debut": "2026-12-15T02:19:42+01:00",
+            "fin": "2026-12-15T02:20:49+01:00",
+            "minutes": 1.1,
+            "echecs": 0,
+            "aRegarder": 2,
             "statut": "complet",
             "parControle": {}
           }

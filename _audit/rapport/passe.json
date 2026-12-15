@@ -1,16 +1,16 @@
 {
- "id": "20261215-012030-complet-cible-partiel",
- "date": "2026-12-15T00:23:33.116Z",
- "date_locale": "2026-12-15T01:23:33+01:00",
+ "id": "20261215-021942-complet-cible-partiel",
+ "date": "2026-12-15T01:20:49.326Z",
+ "date_locale": "2026-12-15T02:20:49+01:00",
  "niveau": "complet",
- "pages": "/contact,/formation,/stages",
+ "pages": "/",
  "etapes": [
   "fichiers",
   "mesures"
  ],
  "version": "1",
  "echecs": 0,
- "aRegarder": 9,
+ "aRegarder": 2,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

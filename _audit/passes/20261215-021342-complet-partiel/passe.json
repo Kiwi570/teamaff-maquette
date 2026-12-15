@@ -1,0 +1,18 @@
+{
+ "id": "20261215-021342-complet-partiel",
+ "date": "2026-12-15T01:17:07.803Z",
+ "date_locale": "2026-12-15T02:17:07+01:00",
+ "niveau": "complet",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "films",
+  "bords"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 2,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}
