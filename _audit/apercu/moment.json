@@ -1,0 +1,62 @@
+[
+ {
+  "nom": "ordinateur",
+  "nombre": 1,
+  "part": 99,
+  "longueur": 1,
+  "epingle": null,
+  "change": null,
+  "seul": 3,
+  "main": 13,
+  "arret": 14,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Tirer dans la zone Girls, 7–12",
+    "Tirer dans la zone Futsal, 7–1",
+    "Tirer dans la zone Gardiens, 7"
+   ]
+  }
+ },
+ {
+  "nom": "telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 1.3,
+  "epingle": null,
+  "change": null,
+  "seul": 4,
+  "main": 71,
+  "arret": 2,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Tirer dans la zone Girls, 7–12",
+    "Tirer dans la zone Futsal, 7–1",
+    "Tirer dans la zone Gardiens, 7"
+   ]
+  }
+ },
+ {
+  "nom": "petit-telephone",
+  "nombre": 1,
+  "part": 100,
+  "longueur": 1.8,
+  "epingle": false,
+  "change": 82,
+  "seul": 4,
+  "main": 66,
+  "arret": 2,
+  "gestes": {
+   "balayage": true,
+   "boutons": 3,
+   "cibles": [
+    "Tirer dans la zone Girls, 7–12",
+    "Tirer dans la zone Futsal, 7–1",
+    "Tirer dans la zone Gardiens, 7"
+   ]
+  }
+ }
+]

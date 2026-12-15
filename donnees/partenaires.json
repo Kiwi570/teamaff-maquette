@@ -1,0 +1,33 @@
+[
+ {
+  "nom": "Banque Cantonale de Fribourg",
+  "image": "partenaires/bcf",
+  "principal": true,
+  "h": 51
+ },
+ {
+  "nom": "Groupe E",
+  "image": "partenaires/groupe-e",
+  "h": 94
+ },
+ {
+  "nom": "Real Sport",
+  "image": "partenaires/realsport",
+  "h": 68
+ },
+ {
+  "nom": "Dany Sport",
+  "image": "partenaires/dany-sport",
+  "h": 320
+ },
+ {
+  "nom": "Fricopy",
+  "image": "partenaires/fricopy",
+  "h": 53
+ },
+ {
+  "nom": "Fricode",
+  "image": "partenaires/fricode",
+  "h": 54
+ }
+]

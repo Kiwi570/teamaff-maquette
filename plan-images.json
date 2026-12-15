@@ -1,0 +1,270 @@
+[
+ {
+  "source": "recu/logo.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "Team AFF-FFV"
+ },
+ {
+  "source": "recu/basic-2.jpg",
+  "nom": "accueil-ouverture",
+  "role": "ouverture",
+  "ratio": "1:1",
+  "cadrage": [
+   54,
+   58
+  ],
+  "beaute": 5,
+  "alt": "Deux jeunes joueurs se disputent le ballon sur le terrain synthétique pendant un stage",
+  "mobile": "4:5"
+ },
+ {
+  "source": "recu/perfectionne-toi-comme-joueur.jpg",
+  "nom": "philosophie",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   62,
+   45
+  ],
+  "beaute": 5,
+  "alt": "Jeune joueur en chasuble verte, concentré pendant l'entraînement"
+ },
+ {
+  "source": "recu/semaine-football.jpg",
+  "nom": "depuis-1996",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   55
+  ],
+  "beaute": 4,
+  "alt": "Jeune joueur du Team AFF-FFV jongle devant le but"
+ },
+ {
+  "source": "recu/canton-team-reve-82.jpg",
+  "nom": "appel",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "4:5",
+  "cadrage": [
+   50,
+   62
+  ],
+  "beaute": 4,
+  "alt": "Photo de groupe d'un stage, des dizaines d'enfants et leurs éducateurs sur la pelouse"
+ },
+ {
+  "source": "recu/canton-team-reve-75.jpg",
+  "nom": "formation-ouverture",
+  "role": "ouverture",
+  "ratio": "3:2",
+  "mobile": "4:3",
+  "cadrage": [
+   50,
+   62
+  ],
+  "beaute": 5,
+  "alt": "Toutes les équipes du Team AFF-FFV en bleu, réunies devant un pont couvert en bois"
+ },
+ {
+  "source": "recu/activitees-speciales.jpg",
+  "nom": "young-boys",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "cadrage": [
+   48,
+   60
+  ],
+  "beaute": 4,
+  "alt": "Les jeunes du Team AFF-FFV en tribune au Stadion Wankdorf, à Berne"
+ },
+ {
+  "source": "recu/entraine-toi-comme-joueuse.jpg",
+  "nom": "feminin",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "cadrage": [
+   48,
+   48
+  ],
+  "beaute": 4,
+  "alt": "Deux joueuses du stage, pouce levé sur le terrain"
+ },
+ {
+  "source": "recu/derniers-stages.jpg",
+  "nom": "stages-ouverture",
+  "role": "ouverture",
+  "ratio": "4:3",
+  "cadrage": [
+   55,
+   55
+  ],
+  "beaute": 5,
+  "alt": "Enfants en chasubles pendant un stage de futsal en salle"
+ },
+ {
+  "source": "recu/basic.jpg",
+  "nom": "stage-basic",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   72,
+   40
+  ],
+  "beaute": 5,
+  "alt": "Jeune joueur en survêtement bleu du stage, au bord du terrain"
+ },
+ {
+  "source": "recu/derniers-stages-5.jpg",
+  "nom": "stage-gardiens",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   52,
+   55
+  ],
+  "beaute": 5,
+  "alt": "Jeune gardien à genoux qui bloque le ballon devant son but"
+ },
+ {
+  "source": "recu/girls-3.jpg",
+  "nom": "stage-girls",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   48,
+   50
+  ],
+  "beaute": 5,
+  "alt": "Joueuse du stage Girls, natte et veste bleu ciel, de dos"
+ },
+ {
+  "source": "recu/derniers-stages-3.jpg",
+  "nom": "stage-futsal",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   40,
+   55
+  ],
+  "beaute": 5,
+  "alt": "Joueur en chasuble qui frappe le ballon de futsal devant le but en salle"
+ },
+ {
+  "source": "recu/canton-team-reve-60.png",
+  "nom": "cup-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "4:5",
+  "cadrage": [
+   44,
+   58
+  ],
+  "beaute": 5,
+  "alt": "Joueurs qui s'élancent en criant de joie sous la neige pendant la St-Nicolas Cup"
+ },
+ {
+  "source": "recu/canton-team-reve-59.png",
+  "nom": "cup-match",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "cadrage": [
+   40,
+   62
+  ],
+  "beaute": 4,
+  "alt": "Match de la St-Nicolas Cup sur le synthétique, neige au bord du terrain"
+ },
+ {
+  "source": "recu/canton-team-reve-61.png",
+  "nom": "cup-joie",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 5,
+  "alt": "Joueurs invités, sourire aux lèvres sous les flocons"
+ },
+ {
+  "source": "recu/perfectionne-toi-comme-gardien.jpg",
+  "nom": "essai",
+  "role": "carte-service",
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   45
+  ],
+  "beaute": 4,
+  "alt": "Deux jeunes joueurs, dont un gardien, posent bras dessus bras dessous"
+ },
+ {
+  "source": "recu/bcf.png",
+  "nom": "partenaires/bcf",
+  "role": "logo-client",
+  "alt": "Banque Cantonale de Fribourg"
+ },
+ {
+  "source": "recu/logo-p35.png",
+  "nom": "partenaires/groupe-e",
+  "role": "logo-client",
+  "alt": "Groupe E"
+ },
+ {
+  "source": "recu/logo-p37.png",
+  "nom": "partenaires/realsport",
+  "role": "logo-client",
+  "alt": "Real Sport"
+ },
+ {
+  "source": "recu/logo-p33.png",
+  "nom": "partenaires/dany-sport",
+  "role": "logo-client",
+  "alt": "Dany Sport"
+ },
+ {
+  "source": "recu/logo-p34.png",
+  "nom": "partenaires/fricopy",
+  "role": "logo-client",
+  "alt": "Fricopy"
+ },
+ {
+  "source": "recu/logo-p36.png",
+  "nom": "partenaires/fricode",
+  "role": "logo-client",
+  "alt": "Fricode"
+ },
+ {
+  "source": "recu/logo-p40.png",
+  "nom": "partenaires/tpf",
+  "role": "logo-client",
+  "alt": "TPF"
+ },
+ {
+  "source": "recu/logo-p63.png",
+  "nom": "partenaires/gerofinance",
+  "role": "logo-client",
+  "alt": "Gerofinance Régie du Rhône"
+ },
+ {
+  "source": "recu/logo-sombre.png",
+  "nom": "st-nicolas-cup",
+  "role": "logo-client",
+  "alt": "TPF St-Nicolas Cup Fribourg"
+ },
+ {
+  "source": "recu/derniers-stages-4.jpg",
+  "nom": "formation-philo",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   52,
+   45
+  ],
+  "beaute": 4,
+  "alt": "Jeune gardienne qui relance le ballon à la main"
+ }
+]

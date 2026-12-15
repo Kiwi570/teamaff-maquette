@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stages net+ FR : Team AFF-FFV</title>
+<meta name="description" content="Basic, Gardiens, Girls et Futsal : les stages net+ FR du Team AFF-FFV pendant les vacances, de 7 à 15 ans, dès CHF 210.– tout compris.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://teamaff-maquette.vercel.app/stages">
+<style>:root{--fond:#0B4A8F;--texte:#FFFFFF;--voile-fond:#0B4A8F;--ouverture-fond:#0B4A8F;--menu-fond:#08376B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/unbounded-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Unbounded';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Unbounded secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0B4A8F">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Team AFF-FFV">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Stages net+ FR : Team AFF-FFV">
+<meta property="og:description" content="Basic, Gardiens, Girls et Futsal : les stages net+ FR du Team AFF-FFV pendant les vacances, de 7 à 15 ans, dès CHF 210.– tout compris.">
+<meta property="og:url" content="https://teamaff-maquette.vercel.app/stages">
+<meta property="og:image" content="https://teamaff-maquette.vercel.app/assets/partage/stages-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Stages net+ FR du Team AFF-FFV">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsOrganization","name":"Team AFF-FFV","sport":"Football","url":"https://teamaff-maquette.vercel.app/","logo":"https://teamaff-maquette.vercel.app/assets/images/logo-480.webp","telephone":"+41788452122","email":"info@teamaff-ffv.ch","foundingDate":"1996","slogan":"Un canton, un team, un rêve","address":{"@type":"PostalAddress","streetAddress":"Chemin de l'Abbé-Freeley 6","postalCode":"1700","addressLocality":"Fribourg","addressCountry":"CH"},"sameAs":["https://www.instagram.com/team.aff","https://www.facebook.com/teamaff1","https://www.youtube.com/@teamaff-ffv6802","https://www.tiktok.com/@team.aff"],"description":"Structure de formation cantonale des jeunes footballeurs d'élite du canton de Fribourg, créée en 1996, qui représente les 99 clubs de l'Association Fribourgeoise de Football."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-240.webp" alt="" width="56" height="64"><span data-voile-libelle>Stages</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-rond" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="3" pathLength="1"/><line x1="-400" y1="100" x2="600" y2="100" stroke="currentColor" stroke-width="3" pathLength="1"/></svg>
+  <img class="ouverture-logo" src="/assets/images/logo-240.webp" alt="" width="88" height="100">
+  <span class="ouverture-ballon" data-ouverture-objet></span>
+  <p class="ouverture-ligne">Un canton, un team, un rêve</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Team AFF-FFV" data-libelle="Accueil">
+      <img src="/assets/images/logo-240.webp" alt="" width="44" height="50"><span>Team AFF-FFV</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/formation" data-libelle="La formation">La formation</a></li><li><a href="/stages" data-libelle="Stages" aria-current="page">Stages</a></li><li><a href="/st-nicolas-cup" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/stages#inscription" data-libelle="Stages">S&#39;inscrire</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/formation" class="menu-lien" data-libelle="La formation">La formation</a></li><li style="--i:2"><a href="/stages" class="menu-lien" data-libelle="Stages" aria-current="page">Stages</a></li><li style="--i:3"><a href="/st-nicolas-cup" class="menu-lien" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a href="/stages#inscription" class="bouton" data-libelle="Stages">S&#39;inscrire à un stage</a><a class="bouton bouton--contour" href="tel:+41788452122">Appeler +41 78 845 21 22</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="s-tete fond-bleu" id="debut">
+  <div class="s-tete-grille">
+    <div class="s-tete-texte">
+      <p class="surtitre">Stages net+ FR</p>
+      <p class="s-prix" data-prix aria-hidden="true" data-effet="prix-qui-se-pose"><span class="s-prix-des">dès</span> <span class="s-prix-chf">CHF</span> <span class="s-prix-n">210.–</span></p>
+      <h1 data-anime="lignes">Des vacances au centre de formation.</h1>
+      <p class="s-tete-intro" data-anime>Basic, Gardiens, Girls et Futsal : des stages pour les 7 à 15 ans, conçus par les responsables du Team AFF-FFV et encadrés par des éducateurs diplômés.</p>
+      <div class="s-tete-actions" data-anime>
+        <a class="bouton" href="#calendrier" data-action-principale data-survol="magnetique">Choisir une date</a>
+        <p class="s-compte" data-info-cle><span>Prochain stage</span> <strong>Gardiens · du mardi 30 mars au jeudi 1er avril 2027</strong> <em data-compte="2027-03-30T08:00">Dans 106 jours</em></p>
+      </div>
+    </div>
+    <figure class="media s-tete-media" data-prioritaire data-iris-centre data-fx="zoom" style="--cadrage:55% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/stages-ouverture-mobile-640.webp 640w, /assets/images/stages-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 48vw">
+    <img src="/assets/images/stages-ouverture-1280.webp" srcset="/assets/images/stages-ouverture-640.webp 640w, /assets/images/stages-ouverture-1280.webp 1280w, /assets/images/stages-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 48vw" alt="Enfants en chasubles pendant un stage de futsal en salle" width="1280" height="960" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="s-types fond-craie" id="stages-liste">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Quatre stages, un même terrain.</h2>
+    <ul class="cartes-stages" data-anime="cascade">
+      <li class="carte-stage" id="stage-basic" data-survol="incline">
+        <figure class="media carte-stage-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stage-basic-1168.webp" srcset="/assets/images/stage-basic-480.webp 480w, /assets/images/stage-basic-640.webp 640w, /assets/images/stage-basic-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 24vw" alt="Jeune joueur en survêtement bleu du stage, au bord du terrain" width="1168" height="1461" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="carte-stage-corps">
+          <h3>Basic</h3>
+          <p class="carte-stage-public">Filles et garçons de 7 à 12 ans</p>
+          <p>Une semaine de football pendant les vacances, avec des séances conçues par les responsables du Team AFF-FFV.</p>
+          <ul class="fiche-faits"><li>5 jours</li><li>60 places au plus</li></ul>
+          <p class="carte-stage-prix" data-prix>CHF 320.– <small>tout compris</small></p>
+          <a class="bouton" href="?stage=basic#inscription" data-choisir="basic" data-sans-transition>Choisir ce stage</a>
+        </div>
+      </li><li class="carte-stage" id="stage-gardiens" data-survol="incline">
+        <figure class="media carte-stage-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stage-gardiens-1168.webp" srcset="/assets/images/stage-gardiens-480.webp 480w, /assets/images/stage-gardiens-640.webp 640w, /assets/images/stage-gardiens-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 24vw" alt="Jeune gardien à genoux qui bloque le ballon devant son but" width="1168" height="1461" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="carte-stage-corps">
+          <h3>Gardiens</h3>
+          <p class="carte-stage-public">Filles et garçons de 7 à 15 ans</p>
+          <p>Un entraînement intensif de gardien de but, avec une équipe d&#39;entraîneurs de gardiens diplômés.</p>
+          <ul class="fiche-faits"><li>3 jours</li><li>30 places au plus</li></ul>
+          <p class="carte-stage-prix" data-prix>CHF 210.– <small>tout compris</small></p>
+          <a class="bouton" href="?stage=gardiens#inscription" data-choisir="gardiens" data-sans-transition>Choisir ce stage</a>
+        </div>
+      </li><li class="carte-stage" id="stage-girls" data-survol="incline">
+        <figure class="media carte-stage-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stage-girls-1168.webp" srcset="/assets/images/stage-girls-480.webp 480w, /assets/images/stage-girls-640.webp 640w, /assets/images/stage-girls-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 24vw" alt="Joueuse du stage Girls, natte et veste bleu ciel, de dos" width="1168" height="1461" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="carte-stage-corps">
+          <h3>Girls</h3>
+          <p class="carte-stage-public">Filles de 7 à 12 ans</p>
+          <p>Trois jours entre filles passionnées de football, pendant les vacances d&#39;automne.</p>
+          <ul class="fiche-faits"><li>3 jours</li><li>30 places au plus</li></ul>
+          <p class="carte-stage-prix" data-prix>CHF 210.– <small>tout compris</small></p>
+          <a class="bouton" href="?stage=girls#inscription" data-choisir="girls" data-sans-transition>Choisir ce stage</a>
+        </div>
+      </li><li class="carte-stage" id="stage-futsal" data-survol="incline">
+        <figure class="media carte-stage-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stage-futsal-1168.webp" srcset="/assets/images/stage-futsal-480.webp 480w, /assets/images/stage-futsal-640.webp 640w, /assets/images/stage-futsal-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 24vw" alt="Joueur en chasuble qui frappe le ballon de futsal devant le but en salle" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="carte-stage-corps">
+          <h3>Futsal</h3>
+          <p class="carte-stage-public">Filles et garçons de 7 à 15 ans</p>
+          <p>Un entraînement intensif de futsal en salle, avec des entraîneurs de futsal diplômés.</p>
+          <ul class="fiche-faits"><li>3 jours</li><li>20 places au plus</li></ul>
+          <p class="carte-stage-prix" data-prix>CHF 250.– <small>tout compris</small></p>
+          <a class="bouton" href="?stage=futsal#inscription" data-choisir="futsal" data-sans-transition>Choisir ce stage</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="s-plus fond-bleu" id="compris">
+  <div class="conteneur f-deux">
+    <div>
+      <h2 data-anime="lignes">Compris dans le prix.</h2>
+      <p data-anime>Les séances sont supervisées par les scouts du Team AFF-FFV.</p>
+    </div>
+    <ul class="plus" data-anime="cascade" data-effet="chasubles" data-visuel>
+      <li><span class="plus-icone plus-icone--chasuble" aria-hidden="true"></span><h3>Équipement officiel</h3><p>Chaque enfant reçoit un équipement officiel du Team AFF-FFV.</p></li><li><span class="plus-icone plus-icone--ballon" aria-hidden="true"></span><h3>Matériel officiel</h3><p>Ballons, plots et buts du centre de formation, mis à disposition.</p></li><li><span class="plus-icone plus-icone--joueur" aria-hidden="true"></span><h3>Joueurs du Team</h3><p>Des conseils de joueurs du Team AFF-FFV pendant la semaine.</p></li><li><span class="plus-icone plus-icone--coulisses" aria-hidden="true"></span><h3>Les coulisses</h3><p>La découverte des coulisses de l&#39;installation.</p></li>
+    </ul>
+  </div>
+</section>
+<section class="s-calendrier fond-craie" id="calendrier">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Les prochaines dates.</h2>
+    <p data-anime>Toutes les dates annoncées par le Team, au centre de formation à Fribourg.</p>
+    <ol class="dates" data-anime="cascade" data-effet="dates-qui-se-cochent" data-visuel>
+      <li class="date" data-debut="2027-03-30T08:00" data-fin="2027-04-01T12:00">
+        <p class="date-jour"><strong>30</strong><span>mars</span></p>
+        <div class="date-corps">
+          <h3>Gardiens · Pâques 2027</h3>
+          <p>du mardi 30 mars au jeudi 1er avril 2027, de 8 h le premier jour à 12 h le dernier</p>
+          <p class="date-faits">7–15 ans · 3 jours · 30 places au plus</p>
+        </div>
+        <p class="date-prix" data-prix>CHF 210.–</p>
+        <p class="date-statut"><span class="statut" data-statut>Dans 106 jours</span></p>
+        <a class="bouton bouton--petit" href="?stage=gardiens&date=gardiens-paques-2027#inscription" data-choisir="gardiens" data-date="gardiens-paques-2027" data-sans-transition aria-label="Choisir : Gardiens · Pâques 2027">Choisir</a>
+      </li><li class="date" data-debut="2027-04-05T08:00" data-fin="2027-04-09T15:00">
+        <p class="date-jour"><strong>5</strong><span>avr</span></p>
+        <div class="date-corps">
+          <h3>Basic · Pâques 2027</h3>
+          <p>du lundi 5 avril au vendredi 9 avril 2027, de 8 h le premier jour à 15 h le dernier</p>
+          <p class="date-faits">7–12 ans · 5 jours · 60 places au plus</p>
+        </div>
+        <p class="date-prix" data-prix>CHF 320.–</p>
+        <p class="date-statut"><span class="statut" data-statut>Dans 112 jours</span></p>
+        <a class="bouton bouton--petit" href="?stage=basic&date=basic-paques-2027#inscription" data-choisir="basic" data-date="basic-paques-2027" data-sans-transition aria-label="Choisir : Basic · Pâques 2027">Choisir</a>
+      </li><li class="date" data-debut="2027-08-16T07:00" data-fin="2027-08-20T16:00">
+        <p class="date-jour"><strong>16</strong><span>août</span></p>
+        <div class="date-corps">
+          <h3>Basic · Été 2027</h3>
+          <p>du lundi 16 août au vendredi 20 août 2027, de 7 h le premier jour à 16 h le dernier</p>
+          <p class="date-faits">7–12 ans · 5 jours · 60 places au plus</p>
+        </div>
+        <p class="date-prix" data-prix>CHF 320.–</p>
+        <p class="date-statut"><span class="statut" data-statut>Dans 245 jours</span></p>
+        <a class="bouton bouton--petit" href="?stage=basic&date=basic-ete-2027#inscription" data-choisir="basic" data-date="basic-ete-2027" data-sans-transition aria-label="Choisir : Basic · Été 2027">Choisir</a>
+      </li><li class="date" data-debut="2027-10-18T09:00" data-fin="2027-10-20T12:00">
+        <p class="date-jour"><strong>18</strong><span>oct</span></p>
+        <div class="date-corps">
+          <h3>Gardiens · Automne 2027</h3>
+          <p>du lundi 18 octobre au mercredi 20 octobre 2027, de 9 h le premier jour à 12 h le dernier</p>
+          <p class="date-faits">7–15 ans · 3 jours · 30 places au plus</p>
+        </div>
+        <p class="date-prix" data-prix>CHF 210.–</p>
+        <p class="date-statut"><span class="statut" data-statut>Dans 308 jours</span></p>
+        <a class="bouton bouton--petit" href="?stage=gardiens&date=gardiens-automne-2027#inscription" data-choisir="gardiens" data-date="gardiens-automne-2027" data-sans-transition aria-label="Choisir : Gardiens · Automne 2027">Choisir</a>
+      </li><li class="date" data-debut="2027-10-25T09:00" data-fin="2027-10-27T12:00">
+        <p class="date-jour"><strong>25</strong><span>oct</span></p>
+        <div class="date-corps">
+          <h3>Girls · Automne 2027</h3>
+          <p>du lundi 25 octobre au mercredi 27 octobre 2027, de 9 h le premier jour à 12 h le dernier</p>
+          <p class="date-faits">7–12 ans · 3 jours · 30 places au plus</p>
+        </div>
+        <p class="date-prix" data-prix>CHF 210.–</p>
+        <p class="date-statut"><span class="statut" data-statut>Dans 315 jours</span></p>
+        <a class="bouton bouton--petit" href="?stage=girls&date=girls-automne-2027#inscription" data-choisir="girls" data-date="girls-automne-2027" data-sans-transition aria-label="Choisir : Girls · Automne 2027">Choisir</a>
+      </li><li class="date" data-debut="2027-10-27T13:30" data-fin="2027-10-29T16:00">
+        <p class="date-jour"><strong>27</strong><span>oct</span></p>
+        <div class="date-corps">
+          <h3>Futsal · Automne 2027</h3>
+          <p>du mercredi 27 octobre au vendredi 29 octobre 2027, de 13 h30 le premier jour à 16 h le dernier</p>
+          <p class="date-faits">7–15 ans · 3 jours · 20 places au plus</p>
+        </div>
+        <p class="date-prix" data-prix>CHF 250.–</p>
+        <p class="date-statut"><span class="statut" data-statut>Dans 317 jours</span></p>
+        <a class="bouton bouton--petit" href="?stage=futsal&date=futsal-2027#inscription" data-choisir="futsal" data-date="futsal-2027" data-sans-transition aria-label="Choisir : Futsal · Automne 2027">Choisir</a>
+      </li><li class="date" data-debut="2028-04-18T09:00" data-fin="2028-04-20T12:00">
+        <p class="date-jour"><strong>18</strong><span>avr</span></p>
+        <div class="date-corps">
+          <h3>Gardiens · Pâques 2028</h3>
+          <p>du mardi 18 avril au jeudi 20 avril 2028, de 9 h le premier jour à 12 h le dernier</p>
+          <p class="date-faits">7–15 ans · 3 jours · 30 places au plus</p>
+        </div>
+        <p class="date-prix" data-prix>CHF 210.–</p>
+        <p class="date-statut"><span class="statut" data-statut>Dans 491 jours</span></p>
+        <a class="bouton bouton--petit" href="?stage=gardiens&date=gardiens-paques-2028#inscription" data-choisir="gardiens" data-date="gardiens-paques-2028" data-sans-transition aria-label="Choisir : Gardiens · Pâques 2028">Choisir</a>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="s-inscription fond-bleu" id="inscription">
+  <div class="conteneur insc-grille">
+    <div class="insc-tete">
+      <h2 data-anime="lignes">Inscription.</h2>
+      <p data-anime>Trois étapes : le stage, l&#39;enfant, puis vos coordonnées.</p>
+      <ol class="insc-etapes" aria-hidden="true"><li class="actif">Le stage</li><li>L&#39;enfant</li><li>Vos coordonnées</li></ol>
+    </div>
+    <div class="insc-carte">
+      <form data-formulaire class="formulaire" action="#" novalidate>
+        <fieldset class="etape actif" data-etape="1">
+          <legend>Le stage</legend>
+          <div class="champ"><label for="i-date">Date du stage</label>
+            <select id="i-date" name="date" required><option value="">Choisissez une date</option><option value="gardiens-paques-2027" data-stage="gardiens" data-prix="210">Gardiens · Pâques 2027 · du mardi 30 mars au jeudi 1er avril 2027</option><option value="basic-paques-2027" data-stage="basic" data-prix="320">Basic · Pâques 2027 · du lundi 5 avril au vendredi 9 avril 2027</option><option value="basic-ete-2027" data-stage="basic" data-prix="320">Basic · Été 2027 · du lundi 16 août au vendredi 20 août 2027</option><option value="gardiens-automne-2027" data-stage="gardiens" data-prix="210">Gardiens · Automne 2027 · du lundi 18 octobre au mercredi 20 octobre 2027</option><option value="girls-automne-2027" data-stage="girls" data-prix="210">Girls · Automne 2027 · du lundi 25 octobre au mercredi 27 octobre 2027</option><option value="futsal-2027" data-stage="futsal" data-prix="250">Futsal · Automne 2027 · du mercredi 27 octobre au vendredi 29 octobre 2027</option><option value="gardiens-paques-2028" data-stage="gardiens" data-prix="210">Gardiens · Pâques 2028 · du mardi 18 avril au jeudi 20 avril 2028</option></select></div>
+        </fieldset>
+        <fieldset class="etape" data-etape="2">
+          <legend>L&#39;enfant</legend>
+          <div class="champs-2">
+            <div class="champ"><label for="i-prenom">Prénom de l&#39;enfant</label><input id="i-prenom" name="prenom" autocomplete="off" required></div>
+            <div class="champ"><label for="i-nom">Nom de l&#39;enfant</label><input id="i-nom" name="nom" autocomplete="off" required></div>
+          </div>
+          <div class="champs-2">
+            <div class="champ"><label for="i-naissance">Date de naissance</label><input id="i-naissance" name="naissance" type="date" required></div>
+            <div class="champ"><label for="i-taille">Taille d&#39;équipement</label><select id="i-taille" name="taille"><option>116</option><option>128</option><option selected>140</option><option>152</option><option>164</option><option>S</option><option>M</option></select></div>
+          </div>
+          <div class="champ"><label for="i-club">Club actuel (si l&#39;enfant joue en club)</label><input id="i-club" name="club" autocomplete="off"></div>
+        </fieldset>
+        <fieldset class="etape" data-etape="3">
+          <legend>Vos coordonnées</legend>
+          <div class="champ"><label for="i-parent">Nom du parent</label><input id="i-parent" name="parent" autocomplete="name" required></div>
+          <div class="champs-2">
+            <div class="champ"><label for="i-email">E-mail</label><input id="i-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="champ"><label for="i-tel">Téléphone</label><input id="i-tel" name="tel" type="tel" autocomplete="tel" required></div>
+          </div>
+          <p class="mention-donnees">Ces données servent uniquement à traiter l'inscription, selon la loi fédérale sur la protection des données (nLPD). <span>Politique de confidentialité : à compléter.</span></p>
+        </fieldset>
+        <div class="insc-boutons">
+          <button type="button" class="bouton bouton--contour" data-etape-retour hidden>Retour</button>
+          <button type="button" class="bouton" data-etape-suivant>Continuer</button>
+          <button type="submit" class="bouton" data-etape-envoi>Envoyer l&#39;inscription</button>
+        </div>
+        <p data-message-envoi data-texte="Maquette : rien n&#39;a été envoyé. Sur le site final, le secrétariat confirmera l&#39;inscription par e-mail." role="status" tabindex="-1" hidden></p>
+      </form>
+      <aside class="recap" aria-live="polite">
+        <p class="recap-titre">Votre inscription</p>
+        <p class="recap-stage" data-recap-stage>Choisissez une date</p>
+        <p class="recap-total"><span>Total</span> <strong data-recap-prix data-prix>CHF –</strong></p>
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="s-faq fond-craie" id="questions">
+  <div class="conteneur f-deux">
+    <h2 data-anime="lignes">Questions pratiques.</h2>
+    <div data-anime="cascade"><details class="faq-item"><summary>Qui peut participer ?</summary><p>Les stages Basic et Girls s&#39;adressent aux enfants de 7 à 12 ans ; les stages Gardiens et Futsal, aux 7 à 15 ans. Le stage Girls est réservé aux filles.</p></details><details class="faq-item"><summary>Où se passent les stages ?</summary><p>Au centre de formation du Team AFF-FFV, à Fribourg.</p></details><details class="faq-item"><summary>Qu&#39;est-ce qui est compris ?</summary><p>Le prix est tout compris : équipement officiel du Team AFF-FFV, matériel officiel, conseils de joueurs du Team et découverte des coulisses de l&#39;installation.</p></details><details class="faq-item"><summary>Qui encadre les enfants ?</summary><p>Les séances sont conçues par les responsables du Team AFF-FFV avec l&#39;encadrement technique, menées par une équipe d&#39;éducateurs diplômés et supervisées par les scouts du Team.</p></details><details class="faq-item"><summary>Combien de places ?</summary><p>60 inscriptions au plus pour le stage Basic, 30 pour les stages Gardiens et Girls, 20 pour le stage Futsal.</p></details></div>
+  </div>
+</section>
+<section class="rappel fond-bleu" id="secretariat">
+  <div class="conteneur rappel-grille">
+    <p class="rappel-date" aria-hidden="true"><strong>30</strong><span>mars</span></p>
+    <div>
+      <p class="rappel-prochain">Prochain stage · Gardiens · CHF 210.–</p>
+      <h2 data-anime="lignes">Une question avant d&#39;inscrire votre enfant ?</h2>
+      <p data-anime>Le secrétariat répond lundi, mardi et jeudi matin, et mardi après-midi.</p>
+    </div>
+    <p class="rappel-actions" data-anime><a href="/contact?sujet=Stages#message" class="bouton" data-libelle="Contact" data-survol="magnetique">Contacter le secrétariat</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-240.webp" alt="" width="72" height="82" loading="lazy">
+      <p class="pied-slogan">Un canton, un team, un rêve.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>Team AFF-FFV<br>Chemin de l&#39;Abbé-Freeley 6, 1700 Fribourg<br><a href="tel:+41788452122">+41 78 845 21 22</a><br><a href="mailto:info@teamaff-ffv.ch">info@teamaff-ffv.ch</a></p>
+    </div>
+    <div>
+      <p class="pied-titre">Heures de réception</p>
+      <ul class="pied-horaires"><li><span>Lundi</span> 9 h – 11 h</li><li><span>Mardi</span> 9 h – 11 h et 14 h – 16 h</li><li><span>Jeudi</span> 9 h – 11 h</li></ul>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/formation" data-libelle="La formation">La formation</a></li><li><a href="/stages" data-libelle="Stages" aria-current="page">Stages</a></li><li><a href="/st-nicolas-cup" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre le Team</p>
+      <ul><li><a href="https://www.instagram.com/team.aff" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/teamaff1" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@teamaff-ffv6802" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.tiktok.com/@team.aff" target="_blank" rel="noopener">TikTok</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales · à compléter &nbsp;|&nbsp; Politique de confidentialité · à compléter</p>
+    <p>Maquette : les informations marquées « à compléter » seront fournies par le Team AFF-FFV.</p>
+    <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41788452122">Appeler</a>
+  <a class="bouton" href="/stages#inscription" data-libelle="Stages">S&#39;inscrire</a>
+</div>
+</body>
+</html>

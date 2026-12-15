@@ -1,0 +1,348 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "actionEntete": "S'inscrire",
+    "actionMenu": "S'inscrire à un stage",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette : les informations marquées « à compléter » seront fournies par le Team AFF-FFV.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Un canton, un team, un rêve",
+    "mentions": "Mentions légales",
+    "confidentialite": "Politique de confidentialité",
+    "aCompleter": "à compléter",
+    "reception": "Heures de réception",
+    "reseaux": "Suivre le Team",
+    "partenaire": "Partenaire principal",
+    "contact": "Contact",
+    "slogan": "Un canton, un team, un rêve.",
+    "chf": "CHF",
+    "toutCompris": "tout compris",
+    "places": "places au plus"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Team AFF-FFV : la formation des jeunes footballeurs fribourgeois",
+      "description": "Depuis 1996, le Team AFF-FFV forme les meilleurs jeunes footballeurs du canton de Fribourg : filières de FE-12 à M18, stages net+ FR et TPF St-Nicolas Cup.",
+      "nav": "Accueil",
+      "partageAlt": "Team AFF-FFV : deux jeunes joueurs se disputent le ballon",
+      "accroche": "Un canton. Un team. Un rêve."
+    },
+    "formation": {
+      "titre": "La formation : Team AFF-FFV",
+      "description": "Cinq régions, 99 clubs, un seul team : la filière de formation du canton de Fribourg, de la détection E-11 aux M18, en collaboration avec le BSC Young Boys.",
+      "nav": "La formation",
+      "partageAlt": "Toutes les équipes du Team AFF-FFV réunies",
+      "accroche": "De la détection aux M18"
+    },
+    "stages": {
+      "titre": "Stages net+ FR : Team AFF-FFV",
+      "description": "Basic, Gardiens, Girls et Futsal : les stages net+ FR du Team AFF-FFV pendant les vacances, de 7 à 15 ans, dès CHF 210.– tout compris.",
+      "nav": "Stages",
+      "partageAlt": "Stages net+ FR du Team AFF-FFV",
+      "accroche": "Dès CHF 210.– tout compris"
+    },
+    "st-nicolas-cup": {
+      "titre": "TPF St-Nicolas Cup : Team AFF-FFV",
+      "description": "La TPF St-Nicolas Cup, tournoi U13 et U14 organisé par le Team AFF-FFV à Fribourg : 9e édition les 5 et 6 décembre 2026.",
+      "nav": "St-Nicolas Cup",
+      "partageAlt": "TPF St-Nicolas Cup sous la neige",
+      "accroche": "9 éditions depuis 2016"
+    },
+    "contact": {
+      "titre": "Contact et essai : Team AFF-FFV",
+      "description": "Écrire ou appeler le secrétariat du Team AFF-FFV, à Fribourg, et postuler pour une période d'essai.",
+      "nav": "Contact",
+      "partageAlt": "Contacter le Team AFF-FFV",
+      "accroche": "Postuler pour un essai"
+    },
+    "404": {
+      "titre": "Page introuvable : Team AFF-FFV",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Arrêté !"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "l1": "Un canton.",
+      "l2": "Un team.",
+      "l3": "Un",
+      "l3mot": "rêve.",
+      "texte": "Depuis 1996, le Team AFF-FFV forme les meilleurs jeunes footballeurs et footballeuses du canton de Fribourg.",
+      "action": "S'inscrire à un stage",
+      "info": "Prochain stage",
+      "ballon": "Ballon",
+      "alt": "Deux jeunes joueurs se disputent le ballon sur le terrain synthétique pendant un stage"
+    },
+    "tir": {
+      "surtitre": "Stages net+ FR",
+      "titre": "Tire, et choisis ton stage.",
+      "texte": "Quatre stages pendant les vacances, au centre de formation du Team AFF-FFV à Fribourg. Vise une zone du but.",
+      "consigne": "Glisse le ballon vers le but, ou touche une zone",
+      "but": "But !",
+      "prochaine": "Prochaine date",
+      "inscrire": "S'inscrire à ce stage",
+      "toutes": "Toutes les dates",
+      "region": "Le but : quatre zones, quatre stages",
+      "viser": "Tirer dans la zone"
+    },
+    "filiere": {
+      "surtitre": "La filière",
+      "titre": "De la détection aux M18.",
+      "texte": "Chaque catégorie correspond à une année de naissance. Choisis la tienne, et vois où tu peux jouer.",
+      "garcons": "Garçons",
+      "filles": "Filles",
+      "nes": "Années",
+      "saison": "Années de naissance de la saison 2025-2026, d'après la page des essais.",
+      "yb": "Young Boys",
+      "ybTexte": "Transferts possibles au BSC Young Boys dès la fin des M15.",
+      "action": "Postuler pour un essai",
+      "choix": "Choisir la filière"
+    },
+    "depuis": {
+      "titre": "Un seul team pour tout le canton.",
+      "texte": "Le Team AFF-FFV est la structure de formation cantonale des footballeurs d'élite de Fribourg. Dès 11 ans, les jeunes prometteurs rejoignent ses pôles d'entraînement ; dès les M15, ils jouent dans une seule équipe.",
+      "c1": "année de création",
+      "c2": "clubs membres de l'AFF",
+      "c3": "régions : Sarine, Sud, Singine, Broye et Lac",
+      "c4": "équipe dès les M15",
+      "lien": "Découvrir la formation"
+    },
+    "cup": {
+      "surtitre": "TPF St-Nicolas Cup",
+      "titre": "En décembre, l'Europe est venue jouer à Fribourg.",
+      "texte": "La 9e édition s'est jouée les 5 et 6 décembre 2026, dehors sur les synthétiques de St-Léonard et en salle au Fribourg Olympic, pour les U13 et les U14.",
+      "vainqueurs": "Les vainqueurs de la 9e édition",
+      "nous": "Le Team",
+      "editions": "Une édition, un ballon",
+      "lien": "Tout sur le tournoi"
+    },
+    "philo": {
+      "citation": "Le développement individuel de chaque joueur prime.",
+      "source": "La philosophie du Team AFF-FFV",
+      "texte": "Le Team lie le développement sportif à l'épanouissement personnel et à la scolarité, avec des tâches et des objectifs pour chaque étape.",
+      "lien": "Notre philosophie",
+      "alt": "Jeune joueur en chasuble verte, concentré pendant l'entraînement"
+    },
+    "partenaires": {
+      "titre": "Ils font jouer le canton.",
+      "texte": "Le Team AFF-FFV remercie ses partenaires."
+    },
+    "appel": {
+      "titre": "Le ballon au pied, et l'envie d'aller plus loin ?",
+      "texte": "Les plus jeunes commencent par un stage. Les plus grands postulent pour un essai, avec l'accord de leur club.",
+      "stage": "S'inscrire à un stage",
+      "essai": "Postuler pour un essai"
+    }
+  },
+  "formation": {
+    "tete": {
+      "surtitre": "La formation",
+      "titre": "Former les meilleurs jeunes du canton.",
+      "texte": "Le Team AFF-FFV est le centre de compétence pour la promotion et la formation des jeunes footballeurs fribourgeois.",
+      "action": "Postuler pour un essai",
+      "info": "99 clubs, 5 régions, 1 team"
+    },
+    "objectifs": {
+      "titre": "Quatre objectifs depuis 1996.",
+      "texte": "Créé en 1996, le Team AFF-FFV représente les 99 clubs membres de l'Association Fribourgeoise de Football."
+    },
+    "regions": {
+      "titre": "Cinq régions, un seul team.",
+      "texte": "Dès 11 ans, les jeunes prometteurs sont répartis dans les pôles d'entraînement du Team. Chaque région a son équipe FE-13 et FE-14. Dès les M15, tout le canton joue dans une seule équipe.",
+      "schema": "Schéma : cinq régions qui se rejoignent en une équipe",
+      "un": "Un team"
+    },
+    "filieres": {
+      "titre": "Les filières, année par année.",
+      "texte": "Le Team forme les garçons de FE-12 à M18 et les filles de M14 à M18.",
+      "garcons": "Garçons",
+      "filles": "Filles",
+      "nes": "Nés en",
+      "nees": "Nées en",
+      "detection": "Détections E-11",
+      "detectionTexte": "Les détections E-11 se jouent en tournois, en deux phases : en novembre 2025, deux dimanches de tournoi, puis une liste de joueuses et de joueurs sélectionnés pour la phase 2."
+    },
+    "yb": {
+      "titre": "Jusqu'aux Young Boys.",
+      "texte": "Le Team AFF-FFV collabore avec le BSC Young Boys. Des transferts sont possibles dès la fin des M15.",
+      "alt": "Les jeunes du Team AFF-FFV en tribune au Stadion Wankdorf, à Berne"
+    },
+    "feminin": {
+      "titre": "Le football féminin a sa filière.",
+      "texte": "Trois équipes féminines, M14, M16 et M18, et une sélection féminine. Un stage Girls ouvre la porte aux filles de 7 à 12 ans.",
+      "lien": "Le stage Girls"
+    },
+    "philo": {
+      "titre": "Le développement individuel de chaque joueur prime."
+    },
+    "orga": {
+      "titre": "Qui fait tourner le Team.",
+      "texte": "Un comité de direction, un directeur général et cinq pôles.",
+      "comite": "Comité de direction",
+      "directeur": "Directeur général"
+    },
+    "fin": {
+      "titre": "Ton club pense que tu as le niveau ?",
+      "texte": "Le responsable technique ou juniors de ton club valide ton potentiel, puis tu postules pour une période d'essai.",
+      "action": "Postuler pour un essai"
+    }
+  },
+  "stages": {
+    "tete": {
+      "surtitre": "Stages net+ FR",
+      "des": "dès",
+      "prix": "210.–",
+      "titre": "Des vacances au centre de formation.",
+      "texte": "Basic, Gardiens, Girls et Futsal : des stages pour les 7 à 15 ans, conçus par les responsables du Team AFF-FFV et encadrés par des éducateurs diplômés.",
+      "action": "Choisir une date",
+      "info": "Prochain stage"
+    },
+    "types": {
+      "titre": "Quatre stages, un même terrain.",
+      "choisir": "Choisir ce stage"
+    },
+    "plus": {
+      "titre": "Compris dans le prix.",
+      "texte": "Les séances sont supervisées par les scouts du Team AFF-FFV."
+    },
+    "calendrier": {
+      "titre": "Les prochaines dates.",
+      "texte": "Toutes les dates annoncées par le Team, au centre de formation à Fribourg.",
+      "avenir": "À venir",
+      "enCours": "En cours",
+      "passe": "Terminé",
+      "dans": "Dans",
+      "jours": "jours",
+      "choisir": "Choisir"
+    },
+    "inscription": {
+      "titre": "Inscription.",
+      "texte": "Trois étapes : le stage, l'enfant, puis vos coordonnées.",
+      "etape1": "Le stage",
+      "etape2": "L'enfant",
+      "etape3": "Vos coordonnées",
+      "date": "Date du stage",
+      "prenom": "Prénom de l'enfant",
+      "nom": "Nom de l'enfant",
+      "naissance": "Date de naissance",
+      "club": "Club actuel (si l'enfant joue en club)",
+      "taille": "Taille d'équipement",
+      "parent": "Nom du parent",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "suivant": "Continuer",
+      "retour": "Retour",
+      "envoyer": "Envoyer l'inscription",
+      "recap": "Votre inscription",
+      "total": "Total",
+      "donnees": "Ces données servent uniquement à traiter l'inscription, selon la loi fédérale sur la protection des données (nLPD). <span>Politique de confidentialité : à compléter.</span>",
+      "simule": "Maquette : rien n'a été envoyé. Sur le site final, le secrétariat confirmera l'inscription par e-mail.",
+      "aucun": "Choisissez une date"
+    },
+    "faq": {
+      "titre": "Questions pratiques."
+    },
+    "fin": {
+      "titre": "Une question avant d'inscrire votre enfant ?",
+      "texte": "Le secrétariat répond lundi, mardi et jeudi matin, et mardi après-midi.",
+      "action": "Contacter le secrétariat"
+    }
+  },
+  "cup": {
+    "tete": {
+      "surtitre": "9e édition · 5 et 6 décembre 2026",
+      "titre": "TPF <span class=\"insecable\">St-Nicolas</span> Cup",
+      "texte": "Le tournoi U13 et U14 du Team AFF-FFV, à Fribourg : les meilleures formations suisses et des académies de toute l'Europe.",
+      "action": "Voir les vainqueurs",
+      "info": "Prochaine édition : les dates seront publiées ici."
+    },
+    "lieux": {
+      "titre": "Dehors, puis dedans.",
+      "dehors": "Dehors",
+      "dehorsTexte": "Sur les terrains synthétiques de St-Léonard, à Fribourg.",
+      "dedans": "En salle",
+      "dedansTexte": "Dans la salle de basket du Fribourg Olympic.",
+      "categories": "Deux catégories : U13 et U14, chacune dehors et en salle.",
+      "alt": "Match de la St-Nicolas Cup sur le synthétique, neige au bord du terrain"
+    },
+    "vainqueurs": {
+      "titre": "Les vainqueurs de la 9e édition.",
+      "texte": "Le Team AFF-FFV remporte le tournoi U14 en salle.",
+      "alt": "Joueurs invités, sourire aux lèvres sous les flocons"
+    },
+    "editions": {
+      "titre": "Neuf éditions depuis 2016.",
+      "texte": "Une édition, un ballon."
+    },
+    "clubs": {
+      "titre": "Des académies de toute l'Europe.",
+      "texte": "Au palmarès des éditions passées :"
+    },
+    "partenaires": {
+      "titre": "Avec le soutien de"
+    },
+    "fin": {
+      "titre": "Un club qui voudrait jouer la prochaine édition ?",
+      "texte": "Le tournoi est organisé par le Team AFF-FFV.",
+      "action": "Écrire aux organisateurs"
+    }
+  },
+  "contact": {
+    "tete": {
+      "surtitre": "Contact",
+      "titre": "Parlons football.",
+      "texte": "Le secrétariat du Team AFF-FFV répond par téléphone et par e-mail.",
+      "action": "Postuler pour un essai",
+      "aujourdhui": "Aujourd'hui",
+      "ferme": "Pas de réception ce jour-là",
+      "adresse": "Adresse postale",
+      "plan": "Repère dessiné : l'adresse du Team, à Fribourg"
+    },
+    "essai": {
+      "titre": "Postuler pour un essai.",
+      "texte": "Le responsable technique ou juniors de ton club d'origine doit d'abord valider ton potentiel, sur une attestation à joindre.",
+      "categorie": "Catégorie",
+      "genre": "Je joue avec les",
+      "garcons": "Garçons",
+      "filles": "Filles",
+      "annee": "Année de naissance",
+      "horsCategorie": "Seules les candidatures pour ces catégories reçoivent une réponse.",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "club": "Club d'origine",
+      "poste": "Poste",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "attestation": "Attestation du club d'origine (15 Mo au plus)",
+      "attestationAide": "Le modèle d'attestation est à demander au secrétariat.",
+      "envoyer": "Envoyer ma candidature",
+      "donnees": "Ces données servent uniquement à traiter la candidature, selon la loi fédérale sur la protection des données (nLPD). <span>Politique de confidentialité : à compléter.</span>",
+      "simule": "Maquette : rien n'a été envoyé. Sur le site final, le Team répondra aux candidatures des catégories ouvertes."
+    },
+    "message": {
+      "titre": "Écrire au secrétariat.",
+      "nom": "Nom",
+      "email": "E-mail",
+      "sujet": "Sujet",
+      "message": "Message",
+      "envoyer": "Envoyer le message",
+      "simule": "Maquette : rien n'a été envoyé.",
+      "donnees": "Ces données servent uniquement à vous répondre (nLPD). <span>Politique de confidentialité : à compléter.</span>"
+    }
+  },
+  "introuvable": {
+    "titre": "Arrêté !",
+    "texte": "Cette page n'existe pas ou plus : le ballon est resté dans les gants du gardien.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Jeune gardien à genoux qui bloque le ballon devant son but"
+  }
+}

@@ -1,0 +1,500 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "sport",
+  "formation"
+ ],
+ "metier": "formation football jeunes",
+ "besoin": [],
+ "ton": [
+  "énergique"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "teamaff-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "nolanis-maquette",
+   "client": "Agence de communication visuelle à Strasbourg : print et web, espaces publicitaires, publipostage, photo et vidéo, objets publicitaires, sauvegarde en ligne, formation photo",
+   "metier": "agence de communication visuelle",
+   "pourquoi": "Agence de communication : beige, éventail de couleurs, cartes nettes, sommaire des métiers.",
+   "proche": [
+    "même métier",
+    "ambiance énergique"
+   ],
+   "lumiere": "clair",
+   "note_maquette": 86,
+   "en_ligne": "https://nolanis-maquette.vercel.app",
+   "moment": {
+    "nom": "Le repère de calage",
+    "famille": "geste",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur fait tourner le repère de calage de l'imprimeur : plus il tourne vite, plus la photo se décale en quatre couleurs, puis tout se cale.",
+    "comprend": "Il comprend le métier d'une agence qui imprime : quatre passages d'encre à caler au trait près.",
+    "ensuite": "Il peut ensuite demander son devis.",
+    "mecanique": "objet à faire tourner avec élan (souris, doigt, clavier), décalage des quatre couches en WebGL ; module objet-a-faire-tourner",
+    "images": [
+     "moments/nolanis-maquette/debut-1.jpg",
+     "moments/nolanis-maquette/debut-2.jpg"
+    ],
+    "fiche": "sections/nolanis-maquette/debut.json",
+    "video": "medias/nolanis-maquette/debut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "nolanis-maquette/debut",
+     "note_section": 5,
+     "titre": "Votre agence de communication visuelle à Strasbourg",
+     "capture": "medias/nolanis-maquette/debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/nolanis-maquette/debut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/nolanis-maquette/debut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "ice-attitude-maquette",
+   "client": "association de team building survie douce, stages de survie, anniversaires et EVG en forêt, à Marly-le-Roi et partout en France",
+   "metier": "stages de survie en forêt",
+   "pourquoi": "Survie en forêt : nuit de forêt et braise orange, feu WebGL qu'on attise, journée où le soleil tourne, équipe autour du feu.",
+   "proche": [
+    "même activité"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 87,
+   "en_ligne": "https://ice-attitude-maquette.vercel.app",
+   "moment": {
+    "nom": "Le feu à attiser",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur maintient le clic pour attiser un feu de camp dans la forêt de nuit ; des braises suivent son pointeur.",
+    "comprend": "Il comprend que le stage commence par là : faire du feu, revenir à l'essentiel.",
+    "ensuite": "Il peut ensuite descendre vers les formules ; le titre se consume en quittant l'écran.",
+    "mecanique": "feu WebGL dans la photo, braises au pointeur, titre qui se consume au défilement",
+    "images": [
+     "moments/ice-attitude-maquette/ouverture-1.jpg",
+     "moments/ice-attitude-maquette/ouverture-2.jpg"
+    ],
+    "fiche": "sections/ice-attitude-maquette/ouverture.json",
+    "video": "medias/ice-attitude-maquette/ouverture-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/ouverture",
+     "note_section": 5,
+     "titre": "ICE Attitude, ICE Attitude",
+     "capture": "medias/ice-attitude-maquette/ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "ice-attitude-maquette/journee",
+     "note_section": 5,
+     "titre": "Une journée en forêt",
+     "capture": "medias/ice-attitude-maquette/journee-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/journee-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/journee.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "page": "stage-survie",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/stage-survie-ouverture",
+     "note_section": 4,
+     "titre": "Les bases de la survie",
+     "capture": "medias/ice-attitude-maquette/stage-survie-ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/stage-survie-ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/stage-survie-ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/stage-survie"
+    },
+    {
+     "page": "team-building",
+     "role": "manifeste",
+     "id": "ice-attitude-maquette/team-building-objectifs",
+     "note_section": 4,
+     "titre": "Ce que vos équipes y gagnent",
+     "capture": "medias/ice-attitude-maquette/team-building-objectifs-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/team-building-objectifs-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/team-building-objectifs.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/team-building"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "ice-attitude-maquette/journee",
+     "note_section": 5,
+     "titre": "Une journée en forêt",
+     "capture": "medias/ice-attitude-maquette/journee-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/journee-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/journee.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/ice-attitude-maquette/ouverture-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/ice-attitude-maquette/ouverture-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "stage-survie",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/stage-survie-ouverture",
+     "note_section": 4,
+     "titre": "Les bases de la survie",
+     "capture": "medias/ice-attitude-maquette/stage-survie-ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/stage-survie-ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/stage-survie-ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/stage-survie"
+    },
+    {
+     "page": "team-building",
+     "role": "manifeste",
+     "id": "ice-attitude-maquette/team-building-objectifs",
+     "note_section": 4,
+     "titre": "Ce que vos équipes y gagnent",
+     "capture": "medias/ice-attitude-maquette/team-building-objectifs-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/team-building-objectifs-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/team-building-objectifs.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/team-building"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "observatoire-des-cse-maquette",
+   "client": "observatoire indépendant des relations sociales qui mène des enquêtes auprès des élus de CSE",
+   "metier": "observatoire social et études",
+   "pourquoi": "Observatoire social : crème et bleu marine, ligne de pouls qui traverse la page, graphiques de vraies données.",
+   "proche": [
+    "activité proche"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 90,
+   "en_ligne": "https://observatoire-des-cse-maquette.vercel.app",
+   "moment": {
+    "nom": "L'anonymiseur",
+    "famille": "derriere-dessous",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur voit la fiche d'un répondant se défaire en petits carrés, qui deviennent des points parmi des milliers d'autres.",
+    "comprend": "Il comprend la promesse d'anonymat, une garantie après l'autre (quatre).",
+    "ensuite": "Il peut ensuite participer à l'enquête.",
+    "mecanique": "section épinglée, fiche découpée en particules sur canvas 2D ; module dissolution-en-particules",
+    "images": [
+     "moments/observatoire-des-cse-maquette/garanties-1.jpg",
+     "moments/observatoire-des-cse-maquette/garanties-2.jpg"
+    ],
+    "fiche": "sections/observatoire-des-cse-maquette/garanties.json",
+    "video": "medias/observatoire-des-cse-maquette/garanties-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/haut",
+     "note_section": 4,
+     "titre": "Héros prise de pouls",
+     "capture": "medias/observatoire-des-cse-maquette/haut-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/haut-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/haut.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "observatoire-des-cse-maquette/participer",
+     "note_section": 5,
+     "titre": "Téléphone épinglé du parcours",
+     "capture": "medias/observatoire-des-cse-maquette/participer-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/participer-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/participer.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app"
+    },
+    {
+     "page": "enquete-rps-2026",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/enquete-rps-2026-phero",
+     "note_section": 3,
+     "titre": "Tête de la page enquête",
+     "capture": "medias/observatoire-des-cse-maquette/enquete-rps-2026-phero-p1440.jpg",
+     "video": null,
+     "fiche": "sections/observatoire-des-cse-maquette/enquete-rps-2026-phero.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/enquete-rps-2026"
+    },
+    {
+     "page": "resultats",
+     "role": "chiffres",
+     "id": "observatoire-des-cse-maquette/resultats-etude-1",
+     "note_section": 4,
+     "titre": "Bascule avec ou sans syndicat",
+     "capture": "medias/observatoire-des-cse-maquette/resultats-etude-1-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/resultats-etude-1-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/resultats-etude-1.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/resultats"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/haut",
+     "note_section": 4,
+     "titre": "Héros prise de pouls",
+     "capture": "medias/observatoire-des-cse-maquette/haut-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/haut-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/haut.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/observatoire-des-cse-maquette/garanties-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/observatoire-des-cse-maquette/garanties-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "enquete-rps-2026",
+     "role": "ouverture",
+     "id": "observatoire-des-cse-maquette/enquete-rps-2026-phero",
+     "note_section": 3,
+     "titre": "Tête de la page enquête",
+     "capture": "medias/observatoire-des-cse-maquette/enquete-rps-2026-phero-p1440.jpg",
+     "video": null,
+     "fiche": "sections/observatoire-des-cse-maquette/enquete-rps-2026-phero.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/enquete-rps-2026"
+    },
+    {
+     "page": "resultats",
+     "role": "chiffres",
+     "id": "observatoire-des-cse-maquette/resultats-etude-1",
+     "note_section": 4,
+     "titre": "Bascule avec ou sans syndicat",
+     "capture": "medias/observatoire-des-cse-maquette/resultats-etude-1-p1440.jpg",
+     "video": "medias/observatoire-des-cse-maquette/resultats-etude-1-p720.mp4",
+     "fiche": "sections/observatoire-des-cse-maquette/resultats-etude-1.json",
+     "en_ligne": "https://observatoire-des-cse-maquette.vercel.app/resultats"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "laure-polin-maquette",
+   "client": "sculptrice (ardoise taillée, bronze, pneu recyclé), atelier à Bagnolet, vente d'œuvres",
+   "metier": "sculptrice",
+   "pourquoi": "Sculptrice : sombre et minimal, œuvres en grand, Cormorant Garamond.",
+   "proche": [
+    "activité proche"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 90,
+   "en_ligne": "https://laure-polin-maquette.vercel.app",
+   "moment": {
+    "nom": "L'œuvre qui se rassemble",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "seul",
+    "voit": "Le visiteur voit chaque sculpture se rassembler depuis un nuage de poussière d'ardoise, sur un mur dont le relief suit son pointeur.",
+    "comprend": "Il comprend que la matière est le sujet de la sculptrice, avant de lire un mot.",
+    "ensuite": "Il peut ensuite ouvrir l'œuvre affichée depuis son cartel.",
+    "mecanique": "particules WebGL (OGL) qui se rassemblent en image puis laissent la vraie photo, mur d'ardoise en lumière rasante",
+    "images": [
+     "moments/laure-polin-maquette/hero-1.jpg",
+     "moments/laure-polin-maquette/hero-2.jpg"
+    ],
+    "fiche": "sections/laure-polin-maquette/hero.json",
+    "video": "medias/laure-polin-maquette/hero-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/hero",
+     "note_section": 5,
+     "titre": "Œuvres recomposées en poussière d'ardoise",
+     "capture": "medias/laure-polin-maquette/hero-p1440.jpg",
+     "video": "medias/laure-polin-maquette/hero-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/hero.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "laure-polin-maquette/manifeste",
+     "note_section": 4,
+     "titre": "Manifeste au portrait collant",
+     "capture": "medias/laure-polin-maquette/manifeste-p1440.jpg",
+     "video": "medias/laure-polin-maquette/manifeste-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/manifeste.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "page": "oeuvre",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/oeuvre-fiche-entree",
+     "note_section": 3,
+     "titre": "Entrée de la fiche d'œuvre",
+     "capture": "medias/laure-polin-maquette/oeuvre-fiche-entree-p1440.jpg",
+     "video": null,
+     "fiche": "sections/laure-polin-maquette/oeuvre-fiche-entree.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/oeuvre"
+    },
+    {
+     "page": "salle",
+     "role": "galerie",
+     "id": "laure-polin-maquette/salle-salle-zone",
+     "note_section": 4,
+     "titre": "Salle horizontale à l'échelle",
+     "capture": "medias/laure-polin-maquette/salle-salle-zone-p1440.jpg",
+     "video": "medias/laure-polin-maquette/salle-salle-zone-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/salle-salle-zone.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/salle"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "laure-polin-maquette/manifeste",
+     "note_section": 4,
+     "titre": "Manifeste au portrait collant",
+     "capture": "medias/laure-polin-maquette/manifeste-p1440.jpg",
+     "video": "medias/laure-polin-maquette/manifeste-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/manifeste.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/laure-polin-maquette/hero-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/laure-polin-maquette/hero-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "oeuvre",
+     "role": "ouverture",
+     "id": "laure-polin-maquette/oeuvre-fiche-entree",
+     "note_section": 3,
+     "titre": "Entrée de la fiche d'œuvre",
+     "capture": "medias/laure-polin-maquette/oeuvre-fiche-entree-p1440.jpg",
+     "video": null,
+     "fiche": "sections/laure-polin-maquette/oeuvre-fiche-entree.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/oeuvre"
+    },
+    {
+     "page": "salle",
+     "role": "galerie",
+     "id": "laure-polin-maquette/salle-salle-zone",
+     "note_section": 4,
+     "titre": "Salle horizontale à l'échelle",
+     "capture": "medias/laure-polin-maquette/salle-salle-zone-p1440.jpg",
+     "video": "medias/laure-polin-maquette/salle-salle-zone-p720.mp4",
+     "fiche": "sections/laure-polin-maquette/salle-salle-zone.json",
+     "en_ligne": "https://laure-polin-maquette.vercel.app/salle"
+    }
+   ]
+  }
+ ]
+}

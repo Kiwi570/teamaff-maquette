@@ -1,0 +1,31 @@
+{
+  "types": [
+    { "cle": "basic", "nom": "Basic", "public": "Filles et garçons de 7 à 12 ans", "age": "7–12 ans", "duree": "5 jours", "prix": 320, "places": 60, "image": "stage-basic", "zone": "hg",
+      "texte": "Une semaine de football pendant les vacances, avec des séances conçues par les responsables du Team AFF-FFV.",
+      "alt": "Jeune joueur en survêtement bleu du stage, au bord du terrain" },
+    { "cle": "gardiens", "nom": "Gardiens", "public": "Filles et garçons de 7 à 15 ans", "age": "7–15 ans", "duree": "3 jours", "prix": 210, "places": 30, "image": "stage-gardiens", "zone": "bd",
+      "texte": "Un entraînement intensif de gardien de but, avec une équipe d'entraîneurs de gardiens diplômés.",
+      "alt": "Jeune gardien à genoux qui bloque le ballon devant son but" },
+    { "cle": "girls", "nom": "Girls", "public": "Filles de 7 à 12 ans", "age": "7–12 ans", "duree": "3 jours", "prix": 210, "places": 30, "image": "stage-girls", "zone": "hd",
+      "texte": "Trois jours entre filles passionnées de football, pendant les vacances d'automne.",
+      "alt": "Joueuse du stage Girls, natte et veste bleu ciel, de dos" },
+    { "cle": "futsal", "nom": "Futsal", "public": "Filles et garçons de 7 à 15 ans", "age": "7–15 ans", "duree": "3 jours", "prix": 250, "places": 20, "image": "stage-futsal", "zone": "bg",
+      "texte": "Un entraînement intensif de futsal en salle, avec des entraîneurs de futsal diplômés.",
+      "alt": "Joueur en chasuble qui frappe le ballon de futsal devant le but en salle" }
+  ],
+  "dates": [
+    { "id": "gardiens-paques-2027", "type": "gardiens", "nom": "Gardiens · Pâques 2027", "debut": "2027-03-30T08:00", "fin": "2027-04-01T12:00" },
+    { "id": "basic-paques-2027", "type": "basic", "nom": "Basic · Pâques 2027", "debut": "2027-04-05T08:00", "fin": "2027-04-09T15:00" },
+    { "id": "basic-ete-2027", "type": "basic", "nom": "Basic · Été 2027", "debut": "2027-08-16T07:00", "fin": "2027-08-20T16:00" },
+    { "id": "gardiens-automne-2027", "type": "gardiens", "nom": "Gardiens · Automne 2027", "debut": "2027-10-18T09:00", "fin": "2027-10-20T12:00" },
+    { "id": "girls-automne-2027", "type": "girls", "nom": "Girls · Automne 2027", "debut": "2027-10-25T09:00", "fin": "2027-10-27T12:00" },
+    { "id": "futsal-2027", "type": "futsal", "nom": "Futsal · Automne 2027", "debut": "2027-10-27T13:30", "fin": "2027-10-29T16:00" },
+    { "id": "gardiens-paques-2028", "type": "gardiens", "nom": "Gardiens · Pâques 2028", "debut": "2028-04-18T09:00", "fin": "2028-04-20T12:00" }
+  ],
+  "plus": [
+    { "titre": "Équipement officiel", "texte": "Chaque enfant reçoit un équipement officiel du Team AFF-FFV." },
+    { "titre": "Matériel officiel", "texte": "Ballons, plots et buts du centre de formation, mis à disposition." },
+    { "titre": "Joueurs du Team", "texte": "Des conseils de joueurs du Team AFF-FFV pendant la semaine." },
+    { "titre": "Les coulisses", "texte": "La découverte des coulisses de l'installation." }
+  ]
+}

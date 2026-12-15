@@ -1,0 +1,21 @@
+{
+  "nom": "Team AFF-FFV",
+  "adresse": "https://teamaff-maquette.vercel.app",
+  "siteActuel": "www.teamaff-ffv.ch",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "formation", "stages", "st-nicolas-cup", "contact"],
+  "actionEntete": { "page": "stages", "ancre": "inscription" },
+  "couleurs": { "fond": "#0B4A8F", "texte": "#FFFFFF", "voile": "#0B4A8F", "theme": "#0B4A8F", "ouverture": "#0B4A8F", "menu": "#08376B" },
+  "formeVoile": "vague",
+  "contact": { "telephone": "+41 78 845 21 22", "telephoneLien": "+41788452122", "email": "info@teamaff-ffv.ch", "adresse": "Chemin de l'Abbé-Freeley 6, 1700 Fribourg" },
+  "polices": ["/assets/fonts/unbounded-latin-900-normal.woff2", "/assets/fonts/instrument-sans-latin-400-normal.woff2"],
+  "imagePartage": "accueil-ouverture-1280.webp",
+  "curseur": false,
+  "reseaux": [
+    { "nom": "Instagram", "url": "https://www.instagram.com/team.aff" },
+    { "nom": "Facebook", "url": "https://www.facebook.com/teamaff1" },
+    { "nom": "YouTube", "url": "https://www.youtube.com/@teamaff-ffv6802" },
+    { "nom": "TikTok", "url": "https://www.tiktok.com/@team.aff" }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+ "editions": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "vainqueurs": [
+  {
+   "cat": "U14 · dehors",
+   "club": "Stade Rennais"
+  },
+  {
+   "cat": "U13 · dehors",
+   "club": "Stade Rennais"
+  },
+  {
+   "cat": "U14 · en salle",
+   "club": "Team AFF-FFV",
+   "nous": true
+  },
+  {
+   "cat": "U13 · en salle",
+   "club": "Benfica"
+  }
+ ],
+ "clubs": [
+  "Inter",
+  "Juventus",
+  "Benfica",
+  "PSV Eindhoven",
+  "Paris Saint-Germain",
+  "Stade Rennais",
+  "Olympique Lyonnais",
+  "Étoile rouge de Belgrade",
+  "Servette FC",
+  "Grasshopper Club",
+  "FC Bâle",
+  "FC Saint-Gall",
+  "BSC Young Boys"
+ ],
+ "partenaires": [
+  {
+   "nom": "TPF",
+   "image": "partenaires/tpf",
+   "h": 196
+  },
+  {
+   "nom": "Gerofinance Régie du Rhône",
+   "image": "partenaires/gerofinance",
+   "h": 53
+  },
+  {
+   "nom": "Banque Cantonale de Fribourg",
+   "image": "partenaires/bcf",
+   "h": 51
+  },
+  {
+   "nom": "Groupe E",
+   "image": "partenaires/groupe-e",
+   "h": 94
+  },
+  {
+   "nom": "Real Sport",
+   "image": "partenaires/realsport",
+   "h": 68
+  },
+  {
+   "nom": "Dany Sport",
+   "image": "partenaires/dany-sport",
+   "h": 320
+  },
+  {
+   "nom": "Fricopy",
+   "image": "partenaires/fricopy",
+   "h": 53
+  },
+  {
+   "nom": "Fricode",
+   "image": "partenaires/fricode",
+   "h": 54
+  }
+ ]
+}

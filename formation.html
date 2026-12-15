@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La formation : Team AFF-FFV</title>
+<meta name="description" content="Cinq régions, 99 clubs, un seul team : la filière de formation du canton de Fribourg, de la détection E-11 aux M18, en collaboration avec le BSC Young Boys.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://teamaff-maquette.vercel.app/formation">
+<style>:root{--fond:#0B4A8F;--texte:#FFFFFF;--voile-fond:#0B4A8F;--ouverture-fond:#0B4A8F;--menu-fond:#08376B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/unbounded-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Unbounded';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Unbounded secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0B4A8F">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Team AFF-FFV">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La formation : Team AFF-FFV">
+<meta property="og:description" content="Cinq régions, 99 clubs, un seul team : la filière de formation du canton de Fribourg, de la détection E-11 aux M18, en collaboration avec le BSC Young Boys.">
+<meta property="og:url" content="https://teamaff-maquette.vercel.app/formation">
+<meta property="og:image" content="https://teamaff-maquette.vercel.app/assets/partage/formation-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Toutes les équipes du Team AFF-FFV réunies">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsOrganization","name":"Team AFF-FFV","sport":"Football","url":"https://teamaff-maquette.vercel.app/","logo":"https://teamaff-maquette.vercel.app/assets/images/logo-480.webp","telephone":"+41788452122","email":"info@teamaff-ffv.ch","foundingDate":"1996","slogan":"Un canton, un team, un rêve","address":{"@type":"PostalAddress","streetAddress":"Chemin de l'Abbé-Freeley 6","postalCode":"1700","addressLocality":"Fribourg","addressCountry":"CH"},"sameAs":["https://www.instagram.com/team.aff","https://www.facebook.com/teamaff1","https://www.youtube.com/@teamaff-ffv6802","https://www.tiktok.com/@team.aff"],"description":"Structure de formation cantonale des jeunes footballeurs d'élite du canton de Fribourg, créée en 1996, qui représente les 99 clubs de l'Association Fribourgeoise de Football."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-240.webp" alt="" width="56" height="64"><span data-voile-libelle>La formation</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-rond" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="3" pathLength="1"/><line x1="-400" y1="100" x2="600" y2="100" stroke="currentColor" stroke-width="3" pathLength="1"/></svg>
+  <img class="ouverture-logo" src="/assets/images/logo-240.webp" alt="" width="88" height="100">
+  <span class="ouverture-ballon" data-ouverture-objet></span>
+  <p class="ouverture-ligne">Un canton, un team, un rêve</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Team AFF-FFV" data-libelle="Accueil">
+      <img src="/assets/images/logo-240.webp" alt="" width="44" height="50"><span>Team AFF-FFV</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/formation" data-libelle="La formation" aria-current="page">La formation</a></li><li><a href="/stages" data-libelle="Stages">Stages</a></li><li><a href="/st-nicolas-cup" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/stages#inscription" data-libelle="Stages">S&#39;inscrire</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/formation" class="menu-lien" data-libelle="La formation" aria-current="page">La formation</a></li><li style="--i:2"><a href="/stages" class="menu-lien" data-libelle="Stages">Stages</a></li><li style="--i:3"><a href="/st-nicolas-cup" class="menu-lien" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a href="/stages#inscription" class="bouton" data-libelle="Stages">S&#39;inscrire à un stage</a><a class="bouton bouton--contour" href="tel:+41788452122">Appeler +41 78 845 21 22</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="f-tete fond-bleu" id="debut">
+  <div class="f-tete-grille">
+    <div class="f-tete-texte">
+      <p class="surtitre">La formation</p>
+      <h1 data-anime="lignes">Former les meilleurs jeunes du canton.</h1>
+      <p data-anime>Le Team AFF-FFV est le centre de compétence pour la promotion et la formation des jeunes footballeurs fribourgeois.</p>
+      <p class="f-tete-actions" data-anime><a href="/contact#essai" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Postuler pour un essai</a><span class="f-tete-info" data-info-cle>99 clubs, 5 régions, 1 team</span></p>
+      <ul class="plots-regions" aria-label="Cinq régions, un seul team."><li style="--i:0"><span class="cone" aria-hidden="true" data-effet="plots-qui-tombent"></span><span>Sarine</span></li><li style="--i:1"><span class="cone" aria-hidden="true" data-effet="plots-qui-tombent"></span><span>Sud</span></li><li style="--i:2"><span class="cone" aria-hidden="true" data-effet="plots-qui-tombent"></span><span>Singine</span></li><li style="--i:3"><span class="cone" aria-hidden="true" data-effet="plots-qui-tombent"></span><span>Broye</span></li><li style="--i:4"><span class="cone" aria-hidden="true" data-effet="plots-qui-tombent"></span><span>Lac</span></li></ul>
+    </div>
+    <figure class="media f-tete-media" data-prioritaire data-iris-centre data-fx="parallaxe" style="--cadrage:50% 62%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/formation-ouverture-mobile-640.webp 640w, /assets/images/formation-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 52vw">
+    <img src="/assets/images/formation-ouverture-1280.webp" srcset="/assets/images/formation-ouverture-640.webp 640w, /assets/images/formation-ouverture-1280.webp 1280w, /assets/images/formation-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 52vw" alt="Toutes les équipes du Team AFF-FFV en bleu, réunies devant un pont couvert en bois" width="1280" height="853" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="f-objectifs fond-craie" id="team">
+  <div class="conteneur f-deux">
+    <div>
+      <h2 data-anime="lignes">Quatre objectifs depuis 1996.</h2>
+      <p data-anime>Créé en 1996, le Team AFF-FFV représente les 99 clubs membres de l&#39;Association Fribourgeoise de Football.</p>
+    </div>
+    <ul class="coches" data-anime="cascade" data-effet="coches" data-visuel><li style="--i:0"><span class="coche" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 L10 17 L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></span>Améliorer la qualité des catégories de jeunes.</li><li style="--i:1"><span class="coche" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 L10 17 L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></span>Obtenir le label de formation délivré par l&#39;ASF.</li><li style="--i:2"><span class="coche" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 L10 17 L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></span>Optimiser les coûts et les revenus de la formation d&#39;élite.</li><li style="--i:3"><span class="coche" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 L10 17 L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></span>Renforcer l&#39;attrait de la pratique du football dans le canton.</li></ul>
+  </div>
+</section>
+<section class="f-regions fond-bleu" id="regions">
+  <div class="conteneur f-deux f-deux--inverse">
+    <figure class="schema" data-visuel>
+      <svg viewBox="0 0 600 560" role="img" aria-label="Schéma : cinq régions qui se rejoignent en une équipe" data-fx="trace">
+        <path d="M72 407 L300 450" fill="none" stroke="#0B4A8F" stroke-width="6" stroke-linecap="round" data-fx-trait/><path d="M152 271 L300 450" fill="none" stroke="#0B4A8F" stroke-width="6" stroke-linecap="round" data-fx-trait/><path d="M300 218 L300 450" fill="none" stroke="#0B4A8F" stroke-width="6" stroke-linecap="round" data-fx-trait/><path d="M448 271 L300 450" fill="none" stroke="#0B4A8F" stroke-width="6" stroke-linecap="round" data-fx-trait/><path d="M528 407 L300 450" fill="none" stroke="#0B4A8F" stroke-width="6" stroke-linecap="round" data-fx-trait/>
+        <g><circle cx="72" cy="407" r="54" fill="#ffffff" stroke="#0B4A8F" stroke-width="4"/><text x="72" y="413" text-anchor="middle" class="schema-nom">Sarine</text></g><g><circle cx="152" cy="271" r="54" fill="#ffffff" stroke="#0B4A8F" stroke-width="4"/><text x="152" y="277" text-anchor="middle" class="schema-nom">Sud</text></g><g><circle cx="300" cy="218" r="54" fill="#ffffff" stroke="#0B4A8F" stroke-width="4"/><text x="300" y="224" text-anchor="middle" class="schema-nom">Singine</text></g><g><circle cx="448" cy="271" r="54" fill="#ffffff" stroke="#0B4A8F" stroke-width="4"/><text x="448" y="277" text-anchor="middle" class="schema-nom">Broye</text></g><g><circle cx="528" cy="407" r="54" fill="#ffffff" stroke="#0B4A8F" stroke-width="4"/><text x="528" y="413" text-anchor="middle" class="schema-nom">Lac</text></g>
+        <circle cx="300" cy="450" r="92" fill="#E4FF3A"/><text x="300" y="459" text-anchor="middle" class="schema-un">Un team</text>
+      </svg>
+    </figure>
+    <div>
+      <h2 data-anime="lignes">Cinq régions, un seul team.</h2>
+      <p data-anime>Dès 11 ans, les jeunes prometteurs sont répartis dans les pôles d&#39;entraînement du Team. Chaque région a son équipe FE-13 et FE-14. Dès les M15, tout le canton joue dans une seule équipe.</p>
+    </div>
+  </div>
+</section>
+<section class="f-filieres fond-craie" id="filieres">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Les filières, année par année.</h2>
+    <p data-anime>Le Team forme les garçons de FE-12 à M18 et les filles de M14 à M18.</p>
+    <div class="f-colonnes">
+      <div class="f-col">
+        <h3>Garçons</h3>
+        <ol class="categories" data-anime="cascade"><li><strong>FE-12</strong><span class="cat-nom">Footeco</span><span class="cat-annees">Nés en 2015</span><span class="cat-texte">Les premiers pôles d&#39;entraînement du Team.</span></li><li><strong>FE-13</strong><span class="cat-nom">Footeco</span><span class="cat-annees">Nés en 2014</span><span class="cat-texte">Une équipe par région du canton.</span></li><li><strong>FE-14</strong><span class="cat-nom">Footeco</span><span class="cat-annees">Nés en 2013</span><span class="cat-texte">Une équipe par région du canton.</span></li><li><strong>M15</strong><span class="cat-nom">Élite</span><span class="cat-annees">Nés en 2012</span><span class="cat-texte">Une seule équipe pour tout le canton.</span></li><li><strong>M16</strong><span class="cat-nom">Élite</span><span class="cat-annees">Nés en 2011</span><span class="cat-texte">Une seule équipe pour tout le canton.</span></li><li><strong>M18</strong><span class="cat-nom">Élite</span><span class="cat-annees">Nés en 2009 et 2010</span><span class="cat-texte">La dernière marche de la formation.</span></li></ol>
+      </div><div class="f-col">
+        <h3>Filles</h3>
+        <ol class="categories" data-anime="cascade"><li><strong>M14 F</strong><span class="cat-nom">Féminin</span><span class="cat-annees">Nées en 2013 et 2014</span><span class="cat-texte">La première équipe féminine du Team.</span></li><li><strong>M16 F</strong><span class="cat-nom">Féminin</span><span class="cat-annees">Nées en 2011 et 2012</span><span class="cat-texte">Une seule équipe pour tout le canton.</span></li><li><strong>M18 F</strong><span class="cat-nom">Féminin</span><span class="cat-annees">Nées en 2009 et 2010</span><span class="cat-texte">La dernière marche de la formation.</span></li></ol>
+      </div>
+    </div>
+    <div class="detection" data-anime>
+      <h3>Détections E-11</h3>
+      <p>Les détections E-11 se jouent en tournois, en deux phases : en novembre 2025, deux dimanches de tournoi, puis une liste de joueuses et de joueurs sélectionnés pour la phase 2.</p>
+    </div>
+  </div>
+</section>
+<section class="f-yb fond-encre" id="young-boys">
+  <div class="conteneur f-deux">
+    <div>
+      <h2 data-anime="lignes">Jusqu&#39;aux Young Boys.</h2>
+      <p data-anime>Le Team AFF-FFV collabore avec le BSC Young Boys. Des transferts sont possibles dès la fin des M15.</p>
+      <p class="fleche-yb" aria-hidden="true"><span>M15</span><span class="fleche-trait" data-effet="fleche-vers-berne"></span><span>BSC YB</span></p>
+    </div>
+    <figure class="media f-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/young-boys-1168.webp" srcset="/assets/images/young-boys-480.webp 480w, /assets/images/young-boys-640.webp 640w, /assets/images/young-boys-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 46vw" alt="Les jeunes du Team AFF-FFV en tribune au Stadion Wankdorf, à Berne" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="f-feminin fond-craie" id="feminin">
+  <div class="conteneur f-deux f-deux--inverse">
+    <figure class="media f-media" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/feminin-1168.webp" srcset="/assets/images/feminin-480.webp 480w, /assets/images/feminin-640.webp 640w, /assets/images/feminin-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 46vw" alt="Deux joueuses du stage, pouce levé sur le terrain" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Le football féminin a sa filière.</h2>
+      <p data-anime>Trois équipes féminines, M14, M16 et M18, et une sélection féminine. Un stage Girls ouvre la porte aux filles de 7 à 12 ans.</p>
+      <p data-anime><a href="/stages?stage=girls#inscription" class="lien-fleche" data-libelle="Stages">Le stage Girls</a></p>
+    </div>
+  </div>
+</section>
+<section class="f-philo fond-bleu" id="philosophie">
+  <div class="conteneur f-philo-grille">
+    <div>
+      <h2 data-anime="lignes">Le développement individuel de chaque joueur prime.</h2>
+      <ul class="piliers" data-anime="cascade"><li><h3>Le terrain</h3><p>Une formation footballistique orientée sur la progression individuelle, avec des tâches et des objectifs pour chaque étape.</p></li><li><h3>La personne</h3><p>Des entraîneurs formés, attentifs à l&#39;épanouissement sportif et humain, qui transmettent le respect et le sens des responsabilités.</p></li><li><h3>L&#39;école</h3><p>Le développement sportif est lié à la scolarité : l&#39;un ne va pas sans l&#39;autre.</p></li></ul>
+    </div>
+    <figure class="media f-philo-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/formation-philo-1168.webp" srcset="/assets/images/formation-philo-480.webp 480w, /assets/images/formation-philo-640.webp 640w, /assets/images/formation-philo-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 36vw" alt="Jeune gardienne qui relance le ballon à la main" width="1168" height="1461" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="f-orga fond-craie" id="organigramme">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Qui fait tourner le Team.</h2>
+    <p data-anime>Un comité de direction, un directeur général et cinq pôles.</p>
+    <div class="orga" data-visuel>
+      <p class="orga-tete">Comité de direction</p>
+      <span class="orga-lien" aria-hidden="true" data-effet="organigramme"></span>
+      <p class="orga-tete orga-tete--dg">Directeur général</p>
+      <span class="orga-lien" aria-hidden="true" data-effet="organigramme"></span>
+      <ul class="orga-poles" data-anime="cascade"><li><p class="orga-pole">Services</p><ul><li>Administration</li><li>Finances</li><li>Communication</li></ul></li><li><p class="orga-pole">Ventes</p><ul><li>Sponsoring</li><li>Marketing</li><li>Merchandising</li></ul></li><li><p class="orga-pole">Sport</p><ul><li>Secteur T1 à T3</li><li>Secteur FF</li><li>Secteur SAF</li></ul></li><li><p class="orga-pole">Événementiel</p><ul><li>Gastronomie</li><li>Tournois</li><li>Events</li></ul></li><li><p class="orga-pole">Exploitation</p><ul><li>Infrastructures</li><li>Planification</li><li>Logistique</li></ul></li></ul>
+    </div>
+  </div>
+</section>
+<section class="bande fond-encre" id="essai-bande">
+  <div class="conteneur bande-grille">
+    <div>
+      <h2 data-anime="lignes">Ton club pense que tu as le niveau ?</h2>
+      <p data-anime>Le responsable technique ou juniors de ton club valide ton potentiel, puis tu postules pour une période d&#39;essai.</p>
+    </div>
+    <p data-anime><a href="/contact#essai" class="bouton" data-libelle="Contact" data-survol="magnetique">Postuler pour un essai</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-240.webp" alt="" width="72" height="82" loading="lazy">
+      <p class="pied-slogan">Un canton, un team, un rêve.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>Team AFF-FFV<br>Chemin de l&#39;Abbé-Freeley 6, 1700 Fribourg<br><a href="tel:+41788452122">+41 78 845 21 22</a><br><a href="mailto:info@teamaff-ffv.ch">info@teamaff-ffv.ch</a></p>
+    </div>
+    <div>
+      <p class="pied-titre">Heures de réception</p>
+      <ul class="pied-horaires"><li><span>Lundi</span> 9 h – 11 h</li><li><span>Mardi</span> 9 h – 11 h et 14 h – 16 h</li><li><span>Jeudi</span> 9 h – 11 h</li></ul>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/formation" data-libelle="La formation" aria-current="page">La formation</a></li><li><a href="/stages" data-libelle="Stages">Stages</a></li><li><a href="/st-nicolas-cup" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre le Team</p>
+      <ul><li><a href="https://www.instagram.com/team.aff" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/teamaff1" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@teamaff-ffv6802" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.tiktok.com/@team.aff" target="_blank" rel="noopener">TikTok</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales · à compléter &nbsp;|&nbsp; Politique de confidentialité · à compléter</p>
+    <p>Maquette : les informations marquées « à compléter » seront fournies par le Team AFF-FFV.</p>
+    <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41788452122">Appeler</a>
+  <a class="bouton" href="/stages#inscription" data-libelle="Stages">S&#39;inscrire</a>
+</div>
+</body>
+</html>

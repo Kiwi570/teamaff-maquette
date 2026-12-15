@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et essai : Team AFF-FFV</title>
+<meta name="description" content="Écrire ou appeler le secrétariat du Team AFF-FFV, à Fribourg, et postuler pour une période d&#39;essai.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://teamaff-maquette.vercel.app/contact">
+<style>:root{--fond:#0B4A8F;--texte:#FFFFFF;--voile-fond:#0B4A8F;--ouverture-fond:#0B4A8F;--menu-fond:#08376B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/unbounded-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Unbounded';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Unbounded secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0B4A8F">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Team AFF-FFV">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et essai : Team AFF-FFV">
+<meta property="og:description" content="Écrire ou appeler le secrétariat du Team AFF-FFV, à Fribourg, et postuler pour une période d&#39;essai.">
+<meta property="og:url" content="https://teamaff-maquette.vercel.app/contact">
+<meta property="og:image" content="https://teamaff-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contacter le Team AFF-FFV">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsOrganization","name":"Team AFF-FFV","sport":"Football","url":"https://teamaff-maquette.vercel.app/","logo":"https://teamaff-maquette.vercel.app/assets/images/logo-480.webp","telephone":"+41788452122","email":"info@teamaff-ffv.ch","foundingDate":"1996","slogan":"Un canton, un team, un rêve","address":{"@type":"PostalAddress","streetAddress":"Chemin de l'Abbé-Freeley 6","postalCode":"1700","addressLocality":"Fribourg","addressCountry":"CH"},"sameAs":["https://www.instagram.com/team.aff","https://www.facebook.com/teamaff1","https://www.youtube.com/@teamaff-ffv6802","https://www.tiktok.com/@team.aff"],"description":"Structure de formation cantonale des jeunes footballeurs d'élite du canton de Fribourg, créée en 1996, qui représente les 99 clubs de l'Association Fribourgeoise de Football."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-240.webp" alt="" width="56" height="64"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-rond" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="3" pathLength="1"/><line x1="-400" y1="100" x2="600" y2="100" stroke="currentColor" stroke-width="3" pathLength="1"/></svg>
+  <img class="ouverture-logo" src="/assets/images/logo-240.webp" alt="" width="88" height="100">
+  <span class="ouverture-ballon" data-ouverture-objet></span>
+  <p class="ouverture-ligne">Un canton, un team, un rêve</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Team AFF-FFV" data-libelle="Accueil">
+      <img src="/assets/images/logo-240.webp" alt="" width="44" height="50"><span>Team AFF-FFV</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/formation" data-libelle="La formation">La formation</a></li><li><a href="/stages" data-libelle="Stages">Stages</a></li><li><a href="/st-nicolas-cup" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/stages#inscription" data-libelle="Stages">S&#39;inscrire</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/formation" class="menu-lien" data-libelle="La formation">La formation</a></li><li style="--i:2"><a href="/stages" class="menu-lien" data-libelle="Stages">Stages</a></li><li style="--i:3"><a href="/st-nicolas-cup" class="menu-lien" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p class="menu-actions"><a href="/stages#inscription" class="bouton" data-libelle="Stages">S&#39;inscrire à un stage</a><a class="bouton bouton--contour" href="tel:+41788452122">Appeler +41 78 845 21 22</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="k-tete fond-bleu" id="debut">
+  <div class="conteneur k-tete-grille">
+    <div>
+      <p class="surtitre">Contact</p>
+      <h1 data-anime="lettres">Parlons football.</h1>
+      <p data-anime>Le secrétariat du Team AFF-FFV répond par téléphone et par e-mail.</p>
+      <ul class="k-coord" data-info-cle data-anime="cascade">
+        <li><a href="tel:+41788452122">+41 78 845 21 22</a></li>
+        <li><a href="mailto:info@teamaff-ffv.ch">info@teamaff-ffv.ch</a></li>
+      </ul>
+      <p data-anime><a class="bouton" href="#essai" data-action-principale data-survol="magnetique">Postuler pour un essai</a></p>
+    </div>
+    <div class="k-carte fond-craie" data-iris-centre>
+      <div class="k-plan" role="img" aria-label="Repère dessiné : l&#39;adresse du Team, à Fribourg">
+        <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#0B1B33" stroke-opacity=".22" stroke-width="10" stroke-linecap="round"><path d="M-10 160 C 90 140, 160 190, 260 150 S 380 90, 420 110"/><path d="M120 -10 C 130 60, 170 110, 200 230"/><path d="M300 -10 L 260 230"/></g><g fill="none" stroke="#0B4A8F" stroke-width="3"><circle cx="205" cy="122" r="26" opacity=".5"/></g></svg>
+        <span class="k-onde" aria-hidden="true"></span>
+        <span class="k-repere" aria-hidden="true" data-effet="repere-qui-tombe"><svg viewBox="0 0 40 52"><path d="M20 2 C 9 2, 2 10, 2 20 C 2 34, 20 50, 20 50 C 20 50, 38 34, 38 20 C 38 10, 31 2, 20 2 Z" fill="#0B4A8F"/><circle cx="20" cy="20" r="7" fill="#E4FF3A"/></svg></span>
+      </div>
+      <p class="k-adresse"><span>Adresse postale</span> Team AFF-FFV<br>Chemin de l&#39;Abbé-Freeley 6, 1700 Fribourg</p>
+      <p class="k-heures-titre">Heures de réception</p>
+      <ul class="k-heures"><li data-jour="1"><span>Lundi</span><span>9 h – 11 h</span></li><li data-jour="2"><span>Mardi</span><span>9 h – 11 h et 14 h – 16 h</span></li><li data-jour="4"><span>Jeudi</span><span>9 h – 11 h</span></li></ul>
+    </div>
+  </div>
+</section>
+<section class="k-essai fond-craie" id="essai">
+  <div class="conteneur k-essai-grille">
+    <div class="k-essai-tete">
+      <h2 data-anime="lignes">Postuler pour un essai.</h2>
+      <p data-anime>Le responsable technique ou juniors de ton club d&#39;origine doit d&#39;abord valider ton potentiel, sur une attestation à joindre.</p>
+      <figure class="media k-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/essai-1168.webp" srcset="/assets/images/essai-480.webp 480w, /assets/images/essai-640.webp 640w, /assets/images/essai-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 36vw" alt="Deux jeunes joueurs, dont un gardien, posent bras dessus bras dessous" width="1168" height="1168" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <form data-formulaire class="formulaire k-form" action="#" novalidate>
+      <fieldset class="k-genre">
+        <legend>Je joue avec les</legend>
+        <label><input type="radio" name="genre" value="garcons" checked> Garçons</label>
+        <label><input type="radio" name="genre" value="filles"> Filles</label>
+      </fieldset>
+      <div class="champs-2">
+        <div class="champ"><label for="e-annee">Année de naissance</label>
+          <select id="e-annee" name="annee" required data-annees-garcons='[{&quot;a&quot;:2015,&quot;cat&quot;:&quot;FE-12&quot;},{&quot;a&quot;:2014,&quot;cat&quot;:&quot;FE-13&quot;},{&quot;a&quot;:2013,&quot;cat&quot;:&quot;FE-14&quot;},{&quot;a&quot;:2012,&quot;cat&quot;:&quot;M15&quot;},{&quot;a&quot;:2011,&quot;cat&quot;:&quot;M16&quot;},{&quot;a&quot;:2010,&quot;cat&quot;:&quot;M18&quot;},{&quot;a&quot;:2009,&quot;cat&quot;:&quot;M18&quot;}]' data-annees-filles='[{&quot;a&quot;:2014,&quot;cat&quot;:&quot;M14 F&quot;},{&quot;a&quot;:2013,&quot;cat&quot;:&quot;M14 F&quot;},{&quot;a&quot;:2012,&quot;cat&quot;:&quot;M16 F&quot;},{&quot;a&quot;:2011,&quot;cat&quot;:&quot;M16 F&quot;},{&quot;a&quot;:2010,&quot;cat&quot;:&quot;M18 F&quot;},{&quot;a&quot;:2009,&quot;cat&quot;:&quot;M18 F&quot;}]'><option value="">–</option><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option><option value="2011">2011</option><option value="2010">2010</option><option value="2009">2009</option></select></div>
+        <div class="champ k-cat"><p class="k-cat-label">Catégorie</p><p class="k-cat-valeur" data-categorie aria-live="polite">–</p></div>
+      </div>
+      <p class="k-hors">Seules les candidatures pour ces catégories reçoivent une réponse.</p>
+      <div class="champs-2">
+        <div class="champ"><label for="e-prenom">Prénom</label><input id="e-prenom" name="prenom" autocomplete="given-name" required></div>
+        <div class="champ"><label for="e-nom">Nom</label><input id="e-nom" name="nom" autocomplete="family-name" required></div>
+      </div>
+      <div class="champs-2">
+        <div class="champ"><label for="e-club">Club d&#39;origine</label><input id="e-club" name="club" required></div>
+        <div class="champ"><label for="e-poste">Poste</label><select id="e-poste" name="poste"><option>Gardien</option><option>Défenseur</option><option selected>Milieu</option><option>Attaquant</option></select></div>
+      </div>
+      <div class="champs-2">
+        <div class="champ"><label for="e-email">E-mail</label><input id="e-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="champ"><label for="e-tel">Téléphone</label><input id="e-tel" name="tel" type="tel" autocomplete="tel" required></div>
+      </div>
+      <div class="champ"><label for="e-attestation">Attestation du club d&#39;origine (15 Mo au plus)</label><input id="e-attestation" name="attestation" type="file" accept=".pdf,.jpg,.jpeg,.png"><p class="champ-aide">Le modèle d&#39;attestation est à demander au secrétariat.</p></div>
+      <p class="mention-donnees">Ces données servent uniquement à traiter la candidature, selon la loi fédérale sur la protection des données (nLPD). <span>Politique de confidentialité : à compléter.</span></p>
+      <button type="submit" class="bouton">Envoyer ma candidature</button>
+      <p data-message-envoi data-texte="Maquette : rien n&#39;a été envoyé. Sur le site final, le Team répondra aux candidatures des catégories ouvertes." role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+<section class="k-message fond-bleu" id="message">
+  <div class="conteneur f-deux">
+    <div>
+      <h2 data-anime="lignes">Écrire au secrétariat.</h2>
+      <p class="pied-titre">Suivre le Team</p>
+      <ul class="k-reseaux" data-anime="cascade"><li><a href="https://www.instagram.com/team.aff" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/teamaff1" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@teamaff-ffv6802" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.tiktok.com/@team.aff" target="_blank" rel="noopener">TikTok</a></li></ul>
+    </div>
+    <form data-formulaire class="formulaire k-form-message" action="#" novalidate>
+      <div class="champs-2">
+        <div class="champ"><label for="m-nom">Nom</label><input id="m-nom" name="nom" autocomplete="name" required></div>
+        <div class="champ"><label for="m-email">E-mail</label><input id="m-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="champ"><label for="m-sujet">Sujet</label><select id="m-sujet" name="sujet"><option value="Stages">Stages</option><option value="Essai">Essai</option><option value="St-Nicolas Cup">St-Nicolas Cup</option><option value="Partenariat">Partenariat</option><option value="Autre">Autre</option></select></div>
+      <div class="champ"><label for="m-message">Message</label><textarea id="m-message" name="message" rows="5" required></textarea></div>
+      <p class="mention-donnees">Ces données servent uniquement à vous répondre (nLPD). <span>Politique de confidentialité : à compléter.</span></p>
+      <button type="submit" class="bouton">Envoyer le message</button>
+      <p data-message-envoi data-texte="Maquette : rien n&#39;a été envoyé." role="status" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-240.webp" alt="" width="72" height="82" loading="lazy">
+      <p class="pied-slogan">Un canton, un team, un rêve.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>Team AFF-FFV<br>Chemin de l&#39;Abbé-Freeley 6, 1700 Fribourg<br><a href="tel:+41788452122">+41 78 845 21 22</a><br><a href="mailto:info@teamaff-ffv.ch">info@teamaff-ffv.ch</a></p>
+    </div>
+    <div>
+      <p class="pied-titre">Heures de réception</p>
+      <ul class="pied-horaires"><li><span>Lundi</span> 9 h – 11 h</li><li><span>Mardi</span> 9 h – 11 h et 14 h – 16 h</li><li><span>Jeudi</span> 9 h – 11 h</li></ul>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/formation" data-libelle="La formation">La formation</a></li><li><a href="/stages" data-libelle="Stages">Stages</a></li><li><a href="/st-nicolas-cup" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre le Team</p>
+      <ul><li><a href="https://www.instagram.com/team.aff" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/teamaff1" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@teamaff-ffv6802" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.tiktok.com/@team.aff" target="_blank" rel="noopener">TikTok</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales · à compléter &nbsp;|&nbsp; Politique de confidentialité · à compléter</p>
+    <p>Maquette : les informations marquées « à compléter » seront fournies par le Team AFF-FFV.</p>
+    <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41788452122">Appeler</a>
+  <a class="bouton" href="/stages#inscription" data-libelle="Stages">S&#39;inscrire</a>
+</div>
+</body>
+</html>

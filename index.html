@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Team AFF-FFV : la formation des jeunes footballeurs fribourgeois</title>
+<meta name="description" content="Depuis 1996, le Team AFF-FFV forme les meilleurs jeunes footballeurs du canton de Fribourg : filières de FE-12 à M18, stages net+ FR et TPF St-Nicolas Cup.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://teamaff-maquette.vercel.app/">
+<style>:root{--fond:#0B4A8F;--texte:#FFFFFF;--voile-fond:#0B4A8F;--ouverture-fond:#0B4A8F;--menu-fond:#08376B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/unbounded-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Unbounded';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Unbounded secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0B4A8F">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Team AFF-FFV">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Team AFF-FFV : la formation des jeunes footballeurs fribourgeois">
+<meta property="og:description" content="Depuis 1996, le Team AFF-FFV forme les meilleurs jeunes footballeurs du canton de Fribourg : filières de FE-12 à M18, stages net+ FR et TPF St-Nicolas Cup.">
+<meta property="og:url" content="https://teamaff-maquette.vercel.app/">
+<meta property="og:image" content="https://teamaff-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Team AFF-FFV : deux jeunes joueurs se disputent le ballon">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsOrganization","name":"Team AFF-FFV","sport":"Football","url":"https://teamaff-maquette.vercel.app/","logo":"https://teamaff-maquette.vercel.app/assets/images/logo-480.webp","telephone":"+41788452122","email":"info@teamaff-ffv.ch","foundingDate":"1996","slogan":"Un canton, un team, un rêve","address":{"@type":"PostalAddress","streetAddress":"Chemin de l'Abbé-Freeley 6","postalCode":"1700","addressLocality":"Fribourg","addressCountry":"CH"},"sameAs":["https://www.instagram.com/team.aff","https://www.facebook.com/teamaff1","https://www.youtube.com/@teamaff-ffv6802","https://www.tiktok.com/@team.aff"],"description":"Structure de formation cantonale des jeunes footballeurs d'élite du canton de Fribourg, créée en 1996, qui représente les 99 clubs de l'Association Fribourgeoise de Football."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-240.webp" alt="" width="56" height="64"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <svg class="ouverture-rond" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="3" pathLength="1"/><line x1="-400" y1="100" x2="600" y2="100" stroke="currentColor" stroke-width="3" pathLength="1"/></svg>
+  <img class="ouverture-logo" src="/assets/images/logo-240.webp" alt="" width="88" height="100">
+  <span class="ouverture-ballon" data-ouverture-objet></span>
+  <p class="ouverture-ligne">Un canton, un team, un rêve</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Team AFF-FFV" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo-240.webp" alt="" width="44" height="50"><span>Team AFF-FFV</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/formation" data-libelle="La formation">La formation</a></li><li><a href="/stages" data-libelle="Stages">Stages</a></li><li><a href="/st-nicolas-cup" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/stages#inscription" data-libelle="Stages">S&#39;inscrire</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/formation" class="menu-lien" data-libelle="La formation">La formation</a></li><li style="--i:2"><a href="/stages" class="menu-lien" data-libelle="Stages">Stages</a></li><li style="--i:3"><a href="/st-nicolas-cup" class="menu-lien" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a href="/stages#inscription" class="bouton" data-libelle="Stages">S&#39;inscrire à un stage</a><a class="bouton bouton--contour" href="tel:+41788452122">Appeler +41 78 845 21 22</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut">
+  <svg class="hero-craie" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-audit-ignorer><circle cx="760" cy="520" r="300" fill="none" stroke="currentColor" stroke-width="4"/><line x1="760" y1="-20" x2="760" y2="1020" stroke="currentColor" stroke-width="4"/><circle cx="760" cy="520" r="9" fill="currentColor"/></svg>
+  <div class="hero-texte">
+    <h1 class="hero-titre" data-anime="gsap"><span class="hero-ligne">Un canton.</span> <span class="hero-ligne">Un team.</span> <span class="hero-ligne">Un <mark>rêve.</mark></span></h1>
+    <p class="hero-intro" data-anime="gsap">Depuis 1996, le Team AFF-FFV forme les meilleurs jeunes footballeurs et footballeuses du canton de Fribourg.</p>
+    <div class="hero-actions" data-anime="gsap">
+      <a href="/stages#inscription" class="bouton" data-libelle="Stages" data-action-principale data-survol="magnetique">S&#39;inscrire à un stage</a>
+      <p class="hero-info" data-info-cle><span>Prochain stage</span> <strong data-prochaine='[{"fin":"2027-04-01T12:00","texte":"Gardiens · du mardi 30 mars au jeudi 1er avril 2027"},{"fin":"2027-04-09T15:00","texte":"Basic · du lundi 5 avril au vendredi 9 avril 2027"},{"fin":"2027-08-20T16:00","texte":"Basic · du lundi 16 août au vendredi 20 août 2027"},{"fin":"2027-10-20T12:00","texte":"Gardiens · du lundi 18 octobre au mercredi 20 octobre 2027"},{"fin":"2027-10-27T12:00","texte":"Girls · du lundi 25 octobre au mercredi 27 octobre 2027"},{"fin":"2027-10-29T16:00","texte":"Futsal · du mercredi 27 octobre au vendredi 29 octobre 2027"},{"fin":"2028-04-20T12:00","texte":"Gardiens · du mardi 18 avril au jeudi 20 avril 2028"}]'>Gardiens · du mardi 30 mars au jeudi 1er avril 2027</strong></p>
+    </div>
+  </div>
+  <div class="hero-visuel">
+    <figure class="media hero-media" data-prioritaire data-effet="photo-qui-respire" style="--cadrage:54% 58%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/accueil-ouverture-mobile-640.webp 640w, /assets/images/accueil-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 46vw">
+    <img src="/assets/images/accueil-ouverture-1280.webp" srcset="/assets/images/accueil-ouverture-640.webp 640w, /assets/images/accueil-ouverture-1280.webp 1280w, /assets/images/accueil-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 46vw" alt="Deux jeunes joueurs se disputent le ballon sur le terrain synthétique pendant un stage" width="1280" height="1280" fetchpriority="high" loading="eager" decoding="sync">
+  </picture>
+</figure>
+    <div class="hero-ballon" data-iris-centre="disque" aria-hidden="true"><span class="hero-ballon-in" data-effet="ballon-qui-jongle"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-hero"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-hero)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span></div>
+    <span class="hero-ombre" aria-hidden="true"></span>
+  </div>
+</section>
+<section class="tir" id="stages-tir" data-moment aria-labelledby="tir-titre">
+  <div class="tir-grille conteneur">
+    <div class="tir-texte">
+      <p class="surtitre">Stages net+ FR</p>
+      <h2 id="tir-titre" data-anime="lignes">Tire, et choisis ton stage.</h2>
+      <p class="tir-intro">Quatre stages pendant les vacances, au centre de formation du Team AFF-FFV à Fribourg. Vise une zone du but.</p>
+    </div>
+    <div class="tir-scene" data-visuel>
+      <div class="tir-but">
+        <svg class="tir-filet" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true">
+          <defs><pattern id="maille" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 7 L7 0 L14 7 L7 14 Z" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/></pattern></defs>
+          <g class="tir-maille"><rect x="0" y="0" width="400" height="200" fill="url(#maille)"/></g>
+          <path class="tir-poteaux" d="M3 200 V3 H397 V200" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+        </svg>
+        <span class="tir-surface" aria-hidden="true"></span>
+        <div class="tir-gardien" aria-hidden="true" data-audit-ignorer><svg class="gardien-svg" viewBox="0 0 120 170" aria-hidden="true" focusable="false">
+<g class="gardien-bras"><path d="M22 58 L4 22" stroke="#E4FF3A" stroke-width="14" stroke-linecap="round" fill="none"/><path d="M98 58 L116 22" stroke="#E4FF3A" stroke-width="14" stroke-linecap="round" fill="none"/>
+<circle cx="4" cy="18" r="10" fill="#0E1A13"/><circle cx="116" cy="18" r="10" fill="#0E1A13"/></g>
+<path d="M44 112 L38 160" stroke="#0E1A13" stroke-width="15" stroke-linecap="round"/><path d="M76 112 L82 160" stroke="#0E1A13" stroke-width="15" stroke-linecap="round"/>
+<rect x="24" y="48" width="72" height="62" rx="22" fill="#E4FF3A"/><rect x="34" y="96" width="52" height="24" rx="8" fill="#0E1A13"/>
+<circle cx="60" cy="30" r="18" fill="#7a4b2e"/><path d="M42 26 Q60 6 78 26 L78 22 Q60 2 42 22 Z" fill="#0E1A13"/>
+</svg></div>
+        <div class="tir-zones" role="group" aria-label="Le but : quatre zones, quatre stages">
+          <button type="button" class="zone zone--hg" data-zone="hg" data-stage="basic" aria-label="Tirer dans la zone Basic, 7–12 ans, CHF 320.–"><span class="zone-etiquette"><span class="zone-nom">Basic</span><span class="zone-info">7–12 ans · CHF 320.–</span></span></button><button type="button" class="zone zone--hd" data-zone="hd" data-stage="girls" aria-label="Tirer dans la zone Girls, 7–12 ans, CHF 210.–"><span class="zone-etiquette"><span class="zone-nom">Girls</span><span class="zone-info">7–12 ans · CHF 210.–</span></span></button><button type="button" class="zone zone--bg" data-zone="bg" data-stage="futsal" aria-label="Tirer dans la zone Futsal, 7–15 ans, CHF 250.–"><span class="zone-etiquette"><span class="zone-nom">Futsal</span><span class="zone-info">7–15 ans · CHF 250.–</span></span></button><button type="button" class="zone zone--bd" data-zone="bd" data-stage="gardiens" aria-label="Tirer dans la zone Gardiens, 7–15 ans, CHF 210.–"><span class="zone-etiquette"><span class="zone-nom">Gardiens</span><span class="zone-info">7–15 ans · CHF 210.–</span></span></button>
+        </div>
+      </div>
+      <div class="tir-point">
+        <button type="button" class="tir-ballon" data-effet="tir-au-but" aria-label="Glisse le ballon vers le but, ou touche une zone"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-tir"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-tir)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></button>
+        <span class="tir-ombre" aria-hidden="true"></span>
+      </div>
+      <p class="tir-consigne">Glisse le ballon vers le but, ou touche une zone</p>
+      <p class="tir-butmsg" aria-hidden="true" data-audit-ignorer>But !</p>
+    </div>
+    <div class="tir-fiches" aria-live="polite">
+      <article class="fiche" data-fiche="basic">
+        <p class="fiche-tag">Stages net+ FR</p>
+        <h3>Basic</h3>
+        <ul class="fiche-faits"><li>Filles et garçons de 7 à 12 ans</li><li>5 jours</li><li>60 places au plus</li></ul>
+        <p class="fiche-prix" data-prix>CHF 320.– <small>tout compris</small></p>
+        <p class="fiche-date"><span>Prochaine date</span> <strong data-prochaine='[{"fin":"2027-04-09T15:00","texte":"du lundi 5 avril au vendredi 9 avril 2027"},{"fin":"2027-08-20T16:00","texte":"du lundi 16 août au vendredi 20 août 2027"}]'>du lundi 5 avril au vendredi 9 avril 2027</strong></p>
+        <p class="fiche-actions"><a href="/stages?stage=basic#inscription" class="bouton" data-libelle="Stages">S&#39;inscrire à ce stage</a></p>
+      </article><article class="fiche actif" data-fiche="gardiens">
+        <p class="fiche-tag">Stages net+ FR</p>
+        <h3>Gardiens</h3>
+        <ul class="fiche-faits"><li>Filles et garçons de 7 à 15 ans</li><li>3 jours</li><li>30 places au plus</li></ul>
+        <p class="fiche-prix" data-prix>CHF 210.– <small>tout compris</small></p>
+        <p class="fiche-date"><span>Prochaine date</span> <strong data-prochaine='[{"fin":"2027-04-01T12:00","texte":"du mardi 30 mars au jeudi 1er avril 2027"},{"fin":"2027-10-20T12:00","texte":"du lundi 18 octobre au mercredi 20 octobre 2027"},{"fin":"2028-04-20T12:00","texte":"du mardi 18 avril au jeudi 20 avril 2028"}]'>du mardi 30 mars au jeudi 1er avril 2027</strong></p>
+        <p class="fiche-actions"><a href="/stages?stage=gardiens#inscription" class="bouton" data-libelle="Stages">S&#39;inscrire à ce stage</a></p>
+      </article><article class="fiche" data-fiche="girls">
+        <p class="fiche-tag">Stages net+ FR</p>
+        <h3>Girls</h3>
+        <ul class="fiche-faits"><li>Filles de 7 à 12 ans</li><li>3 jours</li><li>30 places au plus</li></ul>
+        <p class="fiche-prix" data-prix>CHF 210.– <small>tout compris</small></p>
+        <p class="fiche-date"><span>Prochaine date</span> <strong data-prochaine='[{"fin":"2027-10-27T12:00","texte":"du lundi 25 octobre au mercredi 27 octobre 2027"}]'>du lundi 25 octobre au mercredi 27 octobre 2027</strong></p>
+        <p class="fiche-actions"><a href="/stages?stage=girls#inscription" class="bouton" data-libelle="Stages">S&#39;inscrire à ce stage</a></p>
+      </article><article class="fiche" data-fiche="futsal">
+        <p class="fiche-tag">Stages net+ FR</p>
+        <h3>Futsal</h3>
+        <ul class="fiche-faits"><li>Filles et garçons de 7 à 15 ans</li><li>3 jours</li><li>20 places au plus</li></ul>
+        <p class="fiche-prix" data-prix>CHF 250.– <small>tout compris</small></p>
+        <p class="fiche-date"><span>Prochaine date</span> <strong data-prochaine='[{"fin":"2027-10-29T16:00","texte":"du mercredi 27 octobre au vendredi 29 octobre 2027"}]'>du mercredi 27 octobre au vendredi 29 octobre 2027</strong></p>
+        <p class="fiche-actions"><a href="/stages?stage=futsal#inscription" class="bouton" data-libelle="Stages">S&#39;inscrire à ce stage</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="filiere fond-craie" id="filiere">
+  <div class="conteneur">
+    <div class="filiere-tete">
+      <div>
+        <p class="surtitre">La filière</p>
+        <h2 data-anime="lignes">De la détection aux M18.</h2>
+      </div>
+      <div>
+        <p data-anime>Chaque catégorie correspond à une année de naissance. Choisis la tienne, et vois où tu peux jouer.</p>
+        <div class="bascule" role="group" aria-label="Choisir la filière">
+          <button type="button" aria-pressed="true" data-filiere="garcons">Garçons</button>
+          <button type="button" aria-pressed="false" data-filiere="filles">Filles</button>
+        </div>
+      </div>
+    </div>
+    <div class="pistes">
+    <div class="piste-wrap" data-visuel data-piste="garcons">
+      <h3 class="piste-titre">Garçons</h3>
+      <div class="piste-ligne" aria-hidden="true"><span data-effet="ligne-de-touche"></span></div>
+      <ol class="piste">
+        <li class="plot" style="--i:0"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">E-11</strong><span class="plot-annees">Détections</span><span class="plot-texte"></span></li><li class="plot" style="--i:1"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">FE-12</strong><span class="plot-annees">2015</span><span class="plot-texte">Footeco</span></li><li class="plot" style="--i:2"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">FE-13</strong><span class="plot-annees">2014</span><span class="plot-texte">Footeco</span></li><li class="plot" style="--i:3"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">FE-14</strong><span class="plot-annees">2013</span><span class="plot-texte">Footeco</span></li><li class="plot" style="--i:4"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">M15</strong><span class="plot-annees">2012</span><span class="plot-texte">Élite</span></li><li class="plot" style="--i:5"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">M16</strong><span class="plot-annees">2011</span><span class="plot-texte">Élite</span></li><li class="plot" style="--i:6"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">M18</strong><span class="plot-annees">2009 et 2010</span><span class="plot-texte">Élite</span></li>
+        <li class="plot plot--yb" style="--i:7"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">Young Boys</strong><span class="plot-annees">Transferts possibles au BSC Young Boys dès la fin des M15.</span></li>
+      </ol>
+    </div><div class="piste-wrap" data-visuel data-piste="filles" data-inactif>
+      <h3 class="piste-titre">Filles</h3>
+      <div class="piste-ligne" aria-hidden="true"><span data-effet="ligne-de-touche"></span></div>
+      <ol class="piste">
+        <li class="plot" style="--i:0"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">E-11</strong><span class="plot-annees">Détections</span><span class="plot-texte"></span></li><li class="plot" style="--i:1"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">M14 F</strong><span class="plot-annees">2013 et 2014</span><span class="plot-texte">Féminin</span></li><li class="plot" style="--i:2"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">M16 F</strong><span class="plot-annees">2011 et 2012</span><span class="plot-texte">Féminin</span></li><li class="plot" style="--i:3"><span class="plot-rond" aria-hidden="true"></span><strong class="plot-cat">M18 F</strong><span class="plot-annees">2009 et 2010</span><span class="plot-texte">Féminin</span></li>
+      </ol>
+    </div>
+    </div>
+    <div class="filiere-pied">
+      <p class="filiere-note">Années de naissance de la saison 2025-2026, d&#39;après la page des essais.</p>
+      <a href="/contact#essai" class="bouton" data-libelle="Contact" data-survol="magnetique">Postuler pour un essai</a>
+    </div>
+  </div>
+</section>
+<section class="depuis" id="team">
+  <div class="conteneur depuis-grille">
+    <div>
+      <h2 data-anime="lignes">Un seul team pour tout le canton.</h2>
+      <p data-anime>Le Team AFF-FFV est la structure de formation cantonale des footballeurs d&#39;élite de Fribourg. Dès 11 ans, les jeunes prometteurs rejoignent ses pôles d&#39;entraînement ; dès les M15, ils jouent dans une seule équipe.</p>
+      <ul class="compteurs" data-anime="cascade">
+        <li><strong>1996</strong><span>année de création</span></li>
+        <li><strong data-compteur="99">99</strong><span>clubs membres de l&#39;AFF</span></li>
+        <li><strong data-compteur="5">5</strong><span>régions : Sarine, Sud, Singine, Broye et Lac</span></li>
+        <li><strong>1</strong><span>équipe dès les M15</span></li>
+      </ul>
+      <p data-anime><a href="/formation" class="bouton bouton--contour" data-libelle="La formation">Découvrir la formation</a></p>
+    </div>
+    <figure class="media depuis-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/depuis-1996-1168.webp" srcset="/assets/images/depuis-1996-480.webp 480w, /assets/images/depuis-1996-640.webp 640w, /assets/images/depuis-1996-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 40vw" alt="Jeune joueur du Team AFF-FFV qui jongle devant le but" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="cup fond-encre" id="cup">
+  <div class="conteneur cup-grille">
+    <div class="cup-texte">
+      <p class="surtitre">TPF St-Nicolas Cup</p>
+      <h2 data-anime="lignes">En décembre, l&#39;Europe est venue jouer à Fribourg.</h2>
+      <p data-anime>La 9e édition s&#39;est jouée les 5 et 6 décembre 2026, dehors sur les synthétiques de St-Léonard et en salle au Fribourg Olympic, pour les U13 et les U14.</p>
+      <h3 class="cup-sous">Les vainqueurs de la 9e édition</h3>
+      <ul class="vainqueurs" data-anime="cascade">
+        <li><span>U14 · dehors</span><strong>Stade Rennais</strong></li><li><span>U13 · dehors</span><strong>Stade Rennais</strong></li><li class=&quot;nous&quot;><span>U14 · en salle</span><strong>Team AFF-FFV</strong></li><li><span>U13 · en salle</span><strong>Benfica</strong></li>
+      </ul>
+      <p><a href="/st-nicolas-cup" class="bouton" data-libelle="St-Nicolas Cup" data-survol="magnetique">Tout sur le tournoi</a></p>
+    </div>
+    <figure class="media cup-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/cup-joie-1168.webp" srcset="/assets/images/cup-joie-480.webp 480w, /assets/images/cup-joie-640.webp 640w, /assets/images/cup-joie-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 40vw" alt="Joueurs invités, sourire aux lèvres sous les flocons de la St-Nicolas Cup" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <div class="conteneur editions">
+    <p class="editions-titre">Une édition, un ballon</p>
+    <ol class="editions-liste" data-anime="cascade" data-effet="neuf-ballons"><li style="--i:0"><span class="editions-ballon" aria-hidden="true"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-e0"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-e0)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span><span>2016</span></li><li style="--i:1"><span class="editions-ballon" aria-hidden="true"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-e1"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-e1)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span><span>2017</span></li><li style="--i:2"><span class="editions-ballon" aria-hidden="true"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-e2"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-e2)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span><span>2018</span></li><li style="--i:3"><span class="editions-ballon" aria-hidden="true"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-e3"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-e3)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span><span>2019</span></li><li style="--i:4"><span class="editions-ballon" aria-hidden="true"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-e4"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-e4)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span><span>2022</span></li><li style="--i:5"><span class="editions-ballon" aria-hidden="true"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-e5"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-e5)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span><span>2023</span></li><li style="--i:6"><span class="editions-ballon" aria-hidden="true"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-e6"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-e6)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span><span>2024</span></li><li style="--i:7"><span class="editions-ballon" aria-hidden="true"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-e7"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-e7)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span><span>2025</span></li><li style="--i:8"><span class="editions-ballon" aria-hidden="true"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-e8"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-e8)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span><span>2026</span></li></ol>
+  </div>
+</section>
+<section class="philo fond-craie" id="philosophie">
+  <div class="conteneur philo-grille">
+    <figure class="media philo-media" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/philosophie-1168.webp" srcset="/assets/images/philosophie-480.webp 480w, /assets/images/philosophie-640.webp 640w, /assets/images/philosophie-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 36vw" alt="Jeune joueur en chasuble verte, concentré pendant l&#39;entraînement" width="1168" height="1461" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <figure class="philo-citation">
+      <blockquote><p data-anime="mots">«&nbsp;Le développement individuel de chaque joueur prime.&nbsp;»</p></blockquote>
+      <svg class="philo-trait" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true" data-fx="trace"><path d="M4 16 C 90 4, 180 22, 270 10 S 380 8, 396 14" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+      <figcaption>La philosophie du Team AFF-FFV</figcaption>
+      <p>Le Team lie le développement sportif à l&#39;épanouissement personnel et à la scolarité, avec des tâches et des objectifs pour chaque étape.</p>
+      <p><a href="/formation#philosophie" class="lien-fleche" data-libelle="La formation">Notre philosophie</a></p>
+    </figure>
+  </div>
+</section>
+<section class="partenaires" id="partenaires">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ils font jouer le canton.</h2>
+    <p data-anime>Le Team AFF-FFV remercie ses partenaires.</p>
+    <ul class="logos" data-anime="cascade" data-visuel>
+      <li class="logo-principal"><span class="logo-mention">Partenaire principal</span><img src="/assets/images/partenaires/bcf-320.webp" alt="Banque Cantonale de Fribourg" loading="lazy" width="320" height="51"></li><li class=""><img src="/assets/images/partenaires/groupe-e-320.webp" alt="Groupe E" loading="lazy" width="320" height="94"></li><li class=""><img src="/assets/images/partenaires/realsport-320.webp" alt="Real Sport" loading="lazy" width="320" height="68"></li><li class=""><img src="/assets/images/partenaires/dany-sport-320.webp" alt="Dany Sport" loading="lazy" width="320" height="320"></li><li class=""><img src="/assets/images/partenaires/fricopy-320.webp" alt="Fricopy" loading="lazy" width="320" height="53"></li><li class=""><img src="/assets/images/partenaires/fricode-320.webp" alt="Fricode" loading="lazy" width="320" height="54"></li>
+    </ul>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <figure class="media appel-media" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/appel-mobile-640.webp 640w, /assets/images/appel-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/appel-1280.webp" srcset="/assets/images/appel-640.webp 640w, /assets/images/appel-1280.webp 1280w, /assets/images/appel-1920.webp 1920w" sizes="100vw" alt="Photo de groupe d&#39;un stage : des dizaines d&#39;enfants et leurs éducateurs sur la pelouse" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="conteneur appel-carte-wrap">
+    <div class="appel-carte" data-effet="chasuble-qui-se-pose">
+      <h2>Le ballon au pied, et l&#39;envie d&#39;aller plus loin ?</h2>
+      <p>Les plus jeunes commencent par un stage. Les plus grands postulent pour un essai, avec l&#39;accord de leur club.</p>
+      <p class="appel-actions">
+        <a href="/stages#inscription" class="bouton" data-libelle="Stages" data-survol="magnetique">S&#39;inscrire à un stage</a>
+        <a href="/contact#essai" class="bouton bouton--sombre" data-libelle="Contact" data-survol="magnetique">Postuler pour un essai</a>
+      </p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-240.webp" alt="" width="72" height="82" loading="lazy">
+      <p class="pied-slogan">Un canton, un team, un rêve.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>Team AFF-FFV<br>Chemin de l&#39;Abbé-Freeley 6, 1700 Fribourg<br><a href="tel:+41788452122">+41 78 845 21 22</a><br><a href="mailto:info@teamaff-ffv.ch">info@teamaff-ffv.ch</a></p>
+    </div>
+    <div>
+      <p class="pied-titre">Heures de réception</p>
+      <ul class="pied-horaires"><li><span>Lundi</span> 9 h – 11 h</li><li><span>Mardi</span> 9 h – 11 h et 14 h – 16 h</li><li><span>Jeudi</span> 9 h – 11 h</li></ul>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/formation" data-libelle="La formation">La formation</a></li><li><a href="/stages" data-libelle="Stages">Stages</a></li><li><a href="/st-nicolas-cup" data-libelle="St-Nicolas Cup">St-Nicolas Cup</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre le Team</p>
+      <ul><li><a href="https://www.instagram.com/team.aff" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/teamaff1" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@teamaff-ffv6802" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.tiktok.com/@team.aff" target="_blank" rel="noopener">TikTok</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales · à compléter &nbsp;|&nbsp; Politique de confidentialité · à compléter</p>
+    <p>Maquette : les informations marquées « à compléter » seront fournies par le Team AFF-FFV.</p>
+    <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41788452122">Appeler</a>
+  <a class="bouton" href="/stages#inscription" data-libelle="Stages">S&#39;inscrire</a>
+</div>
+</body>
+</html>

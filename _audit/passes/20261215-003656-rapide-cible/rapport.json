@@ -1,0 +1,138 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "stabilité pendant le défilement (CLS)",
+      "detail": "0.377 (0,05 au plus)",
+      "etape": "fluidite",
+      "page": "/st-nicolas-cup",
+      "taille": "1366×768",
+      "mode": "défilement à la molette, processeur ralenti 4 fois",
+      "selecteur": "footer#pied.pied ; p.vu",
+      "lieux": [
+        "1366×768 défilement à la molette, processeur ralenti 4 fois"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "effet du plan absent",
+      "detail": "« jour-du-jour » : aucun élément data-effet=\"jour-du-jour\"",
+      "etape": "mouvement",
+      "lieux": [
+        ""
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "2 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "stages.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/st-nicolas-cup",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#editions « NEUF ÉDITIONS DEPUIS 2016. Une édition, un ballon. »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/st-nicolas-cup",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#organisateurs « UN CLUB QUI VOUDRAIT JOUER LA PROCHAINE ÉDITION ?  »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 5,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1,
+    "mesures": 6,
+    "films d’ouverture": 2,
+    "films de transition": 2,
+    "bords de l’écran": 1,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 1,
+    "liens et boutons": 1,
+    "liens profonds": 4,
+    "liens vers la page en cours": 1,
+    "changements de hauteur": 1,
+    "fluidité": 2,
+    "défilement selon l’appareil": 5,
+    "mouvement": 2,
+    "effets du plan": 17,
+    "souris immobile": 1,
+    "vitesse": 1,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 6 étape(s) notée(s), 60 min de travail pour 100 min de budget, 1 min d’attente de l’utilisateur.",
+    "Audit rapide : étapes lourdes sur /st-nicolas-cup.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture /st-nicolas-cup (1366×768) : 2430 ms depuis le premier octet",
+    "Ouverture /st-nicolas-cup (390×844) : 2502 ms depuis le premier octet",
+    "film de l'ouverture /st-nicolas-cup 390×844 : réussi à la tentative 3 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 74 images d’intro, 2 de voile et 22 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran /st-nicolas-cup : aucune section épinglée ou plein écran.",
+    "Fluidité /st-nicolas-cup 1366×768 (molette) : 0 % d'images lentes sur 292, tâche la plus longue 0 ms",
+    "Fluidité /st-nicolas-cup 390×844 (doigt) : 0 % d'images lentes sur 1408, tâche la plus longue 0 ms",
+    "mouvement /st-nicolas-cup 1366×768 : 6 section(s) sur 6 bougent au défilement",
+    "mouvement /st-nicolas-cup 390×844 : 6 section(s) sur 6 bougent au défilement",
+    "Vitesse /st-nicolas-cup : 0.31 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": []
+}

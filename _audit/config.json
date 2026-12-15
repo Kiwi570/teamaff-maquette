@@ -1,0 +1,46 @@
+{
+  "siteActuel": "www.teamaff-ffv.ch",
+  "pagesTypes": [
+    "/",
+    "/formation",
+    "/stages",
+    "/st-nicolas-cup",
+    "/contact"
+  ],
+  "effets": [
+    "ballon-qui-jongle",
+    "photo-qui-respire",
+    "tir-au-but",
+    "ligne-de-touche",
+    "neuf-ballons",
+    "chasuble-qui-se-pose",
+    "plots-qui-tombent",
+    "coches",
+    "fleche-vers-berne",
+    "organigramme",
+    "prix-qui-se-pose",
+    "chasubles",
+    "dates-qui-se-cochent",
+    "neige",
+    "dehors-dedans",
+    "frise-des-editions",
+    "repere-qui-tombe",
+    "jour-du-jour"
+  ],
+  "lieuxReels": [
+    "Fribourg",
+    "Sarine",
+    "Singine",
+    "Broye",
+    "St-Léonard",
+    "Fribourg Olympic",
+    "Macolin",
+    "Berne",
+    "Abbé-Freeley"
+  ],
+  "momentGestes": [
+    ".zone--hd",
+    ".zone--bg",
+    ".zone--bd"
+  ]
+}

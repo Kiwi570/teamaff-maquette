@@ -1,0 +1,117 @@
+{
+  "horaires": [
+    {
+      "jour": 1,
+      "nom": "Lundi",
+      "plages": "9 h – 11 h"
+    },
+    {
+      "jour": 2,
+      "nom": "Mardi",
+      "plages": "9 h – 11 h et 14 h – 16 h"
+    },
+    {
+      "jour": 4,
+      "nom": "Jeudi",
+      "plages": "9 h – 11 h"
+    }
+  ],
+  "objectifs": [
+    "Améliorer la qualité des catégories de jeunes.",
+    "Obtenir le label de formation délivré par l'ASF.",
+    "Optimiser les coûts et les revenus de la formation d'élite.",
+    "Renforcer l'attrait de la pratique du football dans le canton."
+  ],
+  "regions": [
+    "Sarine",
+    "Sud",
+    "Singine",
+    "Broye",
+    "Lac"
+  ],
+  "piliers": [
+    {
+      "titre": "Le terrain",
+      "texte": "Une formation footballistique orientée sur la progression individuelle, avec des tâches et des objectifs pour chaque étape."
+    },
+    {
+      "titre": "La personne",
+      "texte": "Des entraîneurs formés, attentifs à l'épanouissement sportif et humain, qui transmettent le respect et le sens des responsabilités."
+    },
+    {
+      "titre": "L'école",
+      "texte": "Le développement sportif est lié à la scolarité : l'un ne va pas sans l'autre."
+    }
+  ],
+  "poles": [
+    {
+      "nom": "Services",
+      "items": [
+        "Administration",
+        "Finances",
+        "Communication"
+      ]
+    },
+    {
+      "nom": "Ventes",
+      "items": [
+        "Sponsoring",
+        "Marketing",
+        "Merchandising"
+      ]
+    },
+    {
+      "nom": "Sport",
+      "items": [
+        "Secteur T1 à T3",
+        "Secteur FF",
+        "Secteur SAF"
+      ]
+    },
+    {
+      "nom": "Événementiel",
+      "items": [
+        "Gastronomie",
+        "Tournois",
+        "Events"
+      ]
+    },
+    {
+      "nom": "Exploitation",
+      "items": [
+        "Infrastructures",
+        "Planification",
+        "Logistique"
+      ]
+    }
+  ],
+  "sujets": [
+    "Stages",
+    "Essai",
+    "St-Nicolas Cup",
+    "Partenariat",
+    "Autre"
+  ],
+  "faq": [
+    {
+      "q": "Qui peut participer ?",
+      "r": "Les stages Basic et Girls s'adressent aux enfants de 7 à 12 ans ; les stages Gardiens et Futsal, aux 7 à 15 ans. Le stage Girls est réservé aux filles."
+    },
+    {
+      "q": "Où se passent les stages ?",
+      "r": "Au centre de formation du Team AFF-FFV, à Fribourg."
+    },
+    {
+      "q": "Qu'est-ce qui est compris ?",
+      "r": "Le prix est tout compris : équipement officiel du Team AFF-FFV, matériel officiel, conseils de joueurs du Team et découverte des coulisses de l'installation."
+    },
+    {
+      "q": "Qui encadre les enfants ?",
+      "r": "Les séances sont conçues par les responsables du Team AFF-FFV avec l'encadrement technique, menées par une équipe d'éducateurs diplômés et supervisées par les scouts du Team."
+    },
+    {
+      "q": "Combien de places ?",
+      "r": "60 inscriptions au plus pour le stage Basic, 30 pour les stages Gardiens et Girls, 20 pour le stage Futsal."
+    }
+  ]
+}

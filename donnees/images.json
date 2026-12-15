@@ -1,0 +1,1604 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo.png",
+    "role": "logo",
+    "alt": "Team AFF-FFV",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "ff604277e29502ba",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 11078,
+      "logo-480.webp": 23700
+    },
+    "media": "c.media({ nom: 'logo', alt: \"Team AFF-FFV\", sizes: '240px' })"
+  },
+  "accueil-ouverture": {
+    "nom": "accueil-ouverture",
+    "source": "recu/basic-2.jpg",
+    "role": "ouverture",
+    "alt": "Deux jeunes joueurs se disputent le ballon sur le terrain synthétique pendant un stage",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "f5d5115b38664fb6",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 13.6,
+      "l": 100,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 414,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,44 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "accueil-ouverture-640.webp",
+      "accueil-ouverture-1280.webp",
+      "accueil-ouverture-1920.webp",
+      "accueil-ouverture-mobile-640.webp",
+      "accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "accueil-ouverture-640.webp": 45382,
+      "accueil-ouverture-1280.webp": 113946,
+      "accueil-ouverture-1920.webp": 175682,
+      "accueil-ouverture-mobile-640.webp": 54582,
+      "accueil-ouverture-mobile-1080.webp": 103490
+    },
+    "media": "c.media({ nom: 'accueil-ouverture', alt: \"Deux jeunes joueurs se disputent le ballon sur le terrain synthétique pendant un stage\", cadrage: '50% 58%', cadrageMobile: '50% 58%', sizes: '100vw', priorite: true })"
+  },
+  "philosophie": {
+    "nom": "philosophie",
+    "source": "recu/perfectionne-toi-comme-joueur.jpg",
+    "role": "carte-service",
+    "alt": "Jeune joueur en chasuble verte, concentré pendant l'entraînement",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "495cca3ee43b77e1",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 669,
+      "top": 0,
+      "width": 1142,
+      "height": 1428,
+      "source": [
+        2000,
+        1428
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "philosophie-480.webp",
+      "philosophie-640.webp",
+      "philosophie-1168.webp"
+    ],
+    "poids": {
+      "philosophie-480.webp": 29160,
+      "philosophie-640.webp": 47890,
+      "philosophie-1168.webp": 116988
+    },
+    "media": "c.media({ nom: 'philosophie', alt: \"Jeune joueur en chasuble verte, concentré pendant l'entraînement\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "depuis-1996": {
+    "nom": "depuis-1996",
+    "source": "recu/semaine-football.jpg",
+    "role": "carte-service",
+    "alt": "Jeune joueur du Team AFF-FFV jongle devant le but",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "dfdd2fc03e87209e",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 267,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "depuis-1996-480.webp",
+      "depuis-1996-640.webp",
+      "depuis-1996-1168.webp"
+    ],
+    "poids": {
+      "depuis-1996-480.webp": 39714,
+      "depuis-1996-640.webp": 61798,
+      "depuis-1996-1168.webp": 156736
+    },
+    "media": "c.media({ nom: 'depuis-1996', alt: \"Jeune joueur du Team AFF-FFV jongle devant le but\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "appel": {
+    "nom": "appel",
+    "source": "recu/canton-team-reve-82.jpg",
+    "role": "section-fond",
+    "alt": "Photo de groupe d'un stage, des dizaines d'enfants et leurs éducateurs sur la pelouse",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f03b788b3e4ba08e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 62%"
+    },
+    "cadrage": "50% 73%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "appel-640.webp",
+      "appel-1280.webp",
+      "appel-1920.webp",
+      "appel-mobile-640.webp",
+      "appel-mobile-1080.webp"
+    ],
+    "poids": {
+      "appel-640.webp": 71156,
+      "appel-1280.webp": 240570,
+      "appel-1920.webp": 314172,
+      "appel-mobile-640.webp": 152648,
+      "appel-mobile-1080.webp": 300686
+    },
+    "media": "c.media({ nom: 'appel', alt: \"Photo de groupe d'un stage, des dizaines d'enfants et leurs éducateurs sur la pelouse\", cadrage: '50% 73%', cadrageMobile: '50% 62%', sizes: '100vw' })"
+  },
+  "formation-ouverture": {
+    "nom": "formation-ouverture",
+    "source": "recu/canton-team-reve-75.jpg",
+    "role": "ouverture",
+    "alt": "Toutes les équipes du Team AFF-FFV en bleu, réunies devant un pont couvert en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "d8446af204cfd82e",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:3",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 62%"
+    },
+    "cadrage": "50% 62%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 95.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1334
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "formation-ouverture-640.webp",
+      "formation-ouverture-1280.webp",
+      "formation-ouverture-1920.webp",
+      "formation-ouverture-mobile-640.webp",
+      "formation-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "formation-ouverture-640.webp": 101288,
+      "formation-ouverture-1280.webp": 278976,
+      "formation-ouverture-1920.webp": 415202,
+      "formation-ouverture-mobile-640.webp": 110930,
+      "formation-ouverture-mobile-1080.webp": 269882
+    },
+    "media": "c.media({ nom: 'formation-ouverture', alt: \"Toutes les équipes du Team AFF-FFV en bleu, réunies devant un pont couvert en bois\", cadrage: '50% 62%', cadrageMobile: '50% 62%', sizes: '100vw', priorite: true })"
+  },
+  "young-boys": {
+    "nom": "young-boys",
+    "source": "recu/activitees-speciales.jpg",
+    "role": "carte-service",
+    "alt": "Les jeunes du Team AFF-FFV en tribune au Stadion Wankdorf, à Berne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "990239be04c5fd76",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "48% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "young-boys-480.webp",
+      "young-boys-640.webp",
+      "young-boys-1168.webp"
+    ],
+    "poids": {
+      "young-boys-480.webp": 44490,
+      "young-boys-640.webp": 74180,
+      "young-boys-1168.webp": 222308
+    },
+    "media": "c.media({ nom: 'young-boys', alt: \"Les jeunes du Team AFF-FFV en tribune au Stadion Wankdorf, à Berne\", cadrage: '48% 60%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "feminin": {
+    "nom": "feminin",
+    "source": "recu/entraine-toi-comme-joueuse.jpg",
+    "role": "carte-service",
+    "alt": "Deux joueuses du stage, pouce levé sur le terrain",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "07bfcbe39973a24f",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "48% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1968,
+      "height": 1312,
+      "source": [
+        1968,
+        1312
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "feminin-480.webp",
+      "feminin-640.webp",
+      "feminin-1168.webp"
+    ],
+    "poids": {
+      "feminin-480.webp": 34622,
+      "feminin-640.webp": 52536,
+      "feminin-1168.webp": 121376
+    },
+    "media": "c.media({ nom: 'feminin', alt: \"Deux joueuses du stage, pouce levé sur le terrain\", cadrage: '48% 48%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "stages-ouverture": {
+    "nom": "stages-ouverture",
+    "source": "recu/derniers-stages.jpg",
+    "role": "ouverture",
+    "alt": "Enfants en chasubles pendant un stage de futsal en salle",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "2df30099ae5f597f",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "57% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 9.1,
+      "l": 85,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 62,
+      "top": 0,
+      "width": 1837,
+      "height": 1378,
+      "source": [
+        2000,
+        1378
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stages-ouverture-640.webp",
+      "stages-ouverture-1280.webp",
+      "stages-ouverture-1920.webp",
+      "stages-ouverture-mobile-640.webp",
+      "stages-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "stages-ouverture-640.webp": 22332,
+      "stages-ouverture-1280.webp": 60952,
+      "stages-ouverture-1920.webp": 118304,
+      "stages-ouverture-mobile-640.webp": 44848,
+      "stages-ouverture-mobile-1080.webp": 95514
+    },
+    "media": "c.media({ nom: 'stages-ouverture', alt: \"Enfants en chasubles pendant un stage de futsal en salle\", cadrage: '57% 55%', cadrageMobile: '50% 55%', sizes: '100vw', priorite: true })"
+  },
+  "stage-basic": {
+    "nom": "stage-basic",
+    "source": "recu/basic.jpg",
+    "role": "carte-service",
+    "alt": "Jeune joueur en survêtement bleu du stage, au bord du terrain",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "9aa3ce2a602ce3a9",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 907,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,1 fois (source de 1066 px après recadrage)"
+    ],
+    "fichiers": [
+      "stage-basic-480.webp",
+      "stage-basic-640.webp",
+      "stage-basic-1168.webp"
+    ],
+    "poids": {
+      "stage-basic-480.webp": 16848,
+      "stage-basic-640.webp": 24210,
+      "stage-basic-1168.webp": 50174
+    },
+    "media": "c.media({ nom: 'stage-basic', alt: \"Jeune joueur en survêtement bleu du stage, au bord du terrain\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "stage-gardiens": {
+    "nom": "stage-gardiens",
+    "source": "recu/derniers-stages-5.jpg",
+    "role": "carte-service",
+    "alt": "Jeune gardien à genoux qui bloque le ballon devant son but",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "0b824aa9fda11f54",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 507,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,1 fois (source de 1066 px après recadrage)"
+    ],
+    "fichiers": [
+      "stage-gardiens-480.webp",
+      "stage-gardiens-640.webp",
+      "stage-gardiens-1168.webp"
+    ],
+    "poids": {
+      "stage-gardiens-480.webp": 36756,
+      "stage-gardiens-640.webp": 55346,
+      "stage-gardiens-1168.webp": 123770
+    },
+    "media": "c.media({ nom: 'stage-gardiens', alt: \"Jeune gardien à genoux qui bloque le ballon devant son but\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "stage-girls": {
+    "nom": "stage-girls",
+    "source": "recu/girls-3.jpg",
+    "role": "carte-service",
+    "alt": "Joueuse du stage Girls, natte et veste bleu ciel, de dos",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "a8968493bb1bb80d",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 427,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,1 fois (source de 1066 px après recadrage)"
+    ],
+    "fichiers": [
+      "stage-girls-480.webp",
+      "stage-girls-640.webp",
+      "stage-girls-1168.webp"
+    ],
+    "poids": {
+      "stage-girls-480.webp": 20876,
+      "stage-girls-640.webp": 33048,
+      "stage-girls-1168.webp": 82596
+    },
+    "media": "c.media({ nom: 'stage-girls', alt: \"Joueuse du stage Girls, natte et veste bleu ciel, de dos\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "stage-futsal": {
+    "nom": "stage-futsal",
+    "source": "recu/derniers-stages-3.jpg",
+    "role": "carte-service",
+    "alt": "Joueur en chasuble qui frappe le ballon de futsal devant le but en salle",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "b9da982bae753d9b",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 237,
+      "top": 0,
+      "width": 1127,
+      "height": 1409,
+      "source": [
+        2000,
+        1409
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stage-futsal-480.webp",
+      "stage-futsal-640.webp",
+      "stage-futsal-1168.webp"
+    ],
+    "poids": {
+      "stage-futsal-480.webp": 45452,
+      "stage-futsal-640.webp": 73698,
+      "stage-futsal-1168.webp": 208798
+    },
+    "media": "c.media({ nom: 'stage-futsal', alt: \"Joueur en chasuble qui frappe le ballon de futsal devant le but en salle\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "cup-ouverture": {
+    "nom": "cup-ouverture",
+    "source": "recu/canton-team-reve-60.png",
+    "role": "ouverture",
+    "alt": "Joueurs qui s'élancent en criant de joie sous la neige pendant la St-Nicolas Cup",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "72172d7f71f6275f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "44% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 97.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 258,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cup-ouverture-640.webp",
+      "cup-ouverture-1280.webp",
+      "cup-ouverture-1920.webp",
+      "cup-ouverture-mobile-640.webp",
+      "cup-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "cup-ouverture-640.webp": 48178,
+      "cup-ouverture-1280.webp": 116488,
+      "cup-ouverture-1920.webp": 187530,
+      "cup-ouverture-mobile-640.webp": 63860,
+      "cup-ouverture-mobile-1080.webp": 118974
+    },
+    "media": "c.media({ nom: 'cup-ouverture', alt: \"Joueurs qui s'élancent en criant de joie sous la neige pendant la St-Nicolas Cup\", cadrage: '44% 50%', cadrageMobile: '50% 58%', sizes: '100vw', priorite: true })"
+  },
+  "cup-match": {
+    "nom": "cup-match",
+    "source": "recu/canton-team-reve-59.png",
+    "role": "carte-service",
+    "alt": "Match de la St-Nicolas Cup sur le synthétique, neige au bord du terrain",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0bbce8bf009a1f8d",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "40% 66%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 87.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cup-match-480.webp",
+      "cup-match-640.webp",
+      "cup-match-1168.webp"
+    ],
+    "poids": {
+      "cup-match-480.webp": 36488,
+      "cup-match-640.webp": 57696,
+      "cup-match-1168.webp": 132516
+    },
+    "media": "c.media({ nom: 'cup-match', alt: \"Match de la St-Nicolas Cup sur le synthétique, neige au bord du terrain\", cadrage: '40% 66%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "cup-joie": {
+    "nom": "cup-joie",
+    "source": "recu/canton-team-reve-61.png",
+    "role": "carte-service",
+    "alt": "Joueurs invités, sourire aux lèvres sous les flocons",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "c9e474802a0d5569",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 435,
+      "top": 0,
+      "width": 1131,
+      "height": 1414,
+      "source": [
+        2000,
+        1414
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cup-joie-480.webp",
+      "cup-joie-640.webp",
+      "cup-joie-1168.webp"
+    ],
+    "poids": {
+      "cup-joie-480.webp": 33036,
+      "cup-joie-640.webp": 50492,
+      "cup-joie-1168.webp": 122754
+    },
+    "media": "c.media({ nom: 'cup-joie', alt: \"Joueurs invités, sourire aux lèvres sous les flocons\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "essai": {
+    "nom": "essai",
+    "source": "recu/perfectionne-toi-comme-gardien.jpg",
+    "role": "carte-service",
+    "alt": "Deux jeunes joueurs, dont un gardien, posent bras dessus bras dessous",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "aa3ed0561ec4052c",
+    "ratio": "1:1",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "52% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 13.6,
+      "l": 93.8,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 312,
+      "top": 0,
+      "width": 1333,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "essai-480.webp",
+      "essai-640.webp",
+      "essai-1168.webp"
+    ],
+    "poids": {
+      "essai-480.webp": 24108,
+      "essai-640.webp": 37356,
+      "essai-1168.webp": 93970
+    },
+    "media": "c.media({ nom: 'essai', alt: \"Deux jeunes joueurs, dont un gardien, posent bras dessus bras dessous\", cadrage: '52% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '1 / 1' })"
+  },
+  "partenaires/bcf": {
+    "nom": "partenaires/bcf",
+    "source": "recu/bcf.png",
+    "role": "logo-client",
+    "alt": "Banque Cantonale de Fribourg",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "b0bc24185a0d9417",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/bcf-160.webp",
+      "partenaires/bcf-320.webp"
+    ],
+    "poids": {
+      "partenaires/bcf-160.webp": 2356,
+      "partenaires/bcf-320.webp": 5786
+    },
+    "media": "c.media({ nom: 'partenaires/bcf', alt: \"Banque Cantonale de Fribourg\", sizes: '160px' })"
+  },
+  "partenaires/groupe-e": {
+    "nom": "partenaires/groupe-e",
+    "source": "recu/logo-p35.png",
+    "role": "logo-client",
+    "alt": "Groupe E",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "b1668e3c15a3f21c",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/groupe-e-160.webp",
+      "partenaires/groupe-e-320.webp"
+    ],
+    "poids": {
+      "partenaires/groupe-e-160.webp": 4818,
+      "partenaires/groupe-e-320.webp": 11524
+    },
+    "media": "c.media({ nom: 'partenaires/groupe-e', alt: \"Groupe E\", sizes: '160px' })"
+  },
+  "partenaires/realsport": {
+    "nom": "partenaires/realsport",
+    "source": "recu/logo-p37.png",
+    "role": "logo-client",
+    "alt": "Real Sport",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "7a97948c6ea747fa",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/realsport-160.webp",
+      "partenaires/realsport-320.webp"
+    ],
+    "poids": {
+      "partenaires/realsport-160.webp": 4482,
+      "partenaires/realsport-320.webp": 9274
+    },
+    "media": "c.media({ nom: 'partenaires/realsport', alt: \"Real Sport\", sizes: '160px' })"
+  },
+  "partenaires/dany-sport": {
+    "nom": "partenaires/dany-sport",
+    "source": "recu/logo-p33.png",
+    "role": "logo-client",
+    "alt": "Dany Sport",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "bd5ab9d6e7b281cc",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/dany-sport-160.webp",
+      "partenaires/dany-sport-320.webp"
+    ],
+    "poids": {
+      "partenaires/dany-sport-160.webp": 20020,
+      "partenaires/dany-sport-320.webp": 47390
+    },
+    "media": "c.media({ nom: 'partenaires/dany-sport', alt: \"Dany Sport\", sizes: '160px' })"
+  },
+  "partenaires/fricopy": {
+    "nom": "partenaires/fricopy",
+    "source": "recu/logo-p34.png",
+    "role": "logo-client",
+    "alt": "Fricopy",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "413680857272d058",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/fricopy-160.webp",
+      "partenaires/fricopy-320.webp"
+    ],
+    "poids": {
+      "partenaires/fricopy-160.webp": 3130,
+      "partenaires/fricopy-320.webp": 6804
+    },
+    "media": "c.media({ nom: 'partenaires/fricopy', alt: \"Fricopy\", sizes: '160px' })"
+  },
+  "partenaires/fricode": {
+    "nom": "partenaires/fricode",
+    "source": "recu/logo-p36.png",
+    "role": "logo-client",
+    "alt": "Fricode",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "6c5344ad6864973a",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/fricode-160.webp",
+      "partenaires/fricode-320.webp"
+    ],
+    "poids": {
+      "partenaires/fricode-160.webp": 2718,
+      "partenaires/fricode-320.webp": 5706
+    },
+    "media": "c.media({ nom: 'partenaires/fricode', alt: \"Fricode\", sizes: '160px' })"
+  },
+  "partenaires/tpf": {
+    "nom": "partenaires/tpf",
+    "source": "recu/logo-p40.png",
+    "role": "logo-client",
+    "alt": "TPF",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "aae062844cbb9614",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/tpf-160.webp",
+      "partenaires/tpf-320.webp"
+    ],
+    "poids": {
+      "partenaires/tpf-160.webp": 5378,
+      "partenaires/tpf-320.webp": 9790
+    },
+    "media": "c.media({ nom: 'partenaires/tpf', alt: \"TPF\", sizes: '160px' })"
+  },
+  "partenaires/gerofinance": {
+    "nom": "partenaires/gerofinance",
+    "source": "recu/logo-p63.png",
+    "role": "logo-client",
+    "alt": "Gerofinance Régie du Rhône",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "a4c4aa3147e8f25a",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/gerofinance-160.webp",
+      "partenaires/gerofinance-320.webp"
+    ],
+    "poids": {
+      "partenaires/gerofinance-160.webp": 4102,
+      "partenaires/gerofinance-320.webp": 10122
+    },
+    "media": "c.media({ nom: 'partenaires/gerofinance', alt: \"Gerofinance Régie du Rhône\", sizes: '160px' })"
+  },
+  "st-nicolas-cup": {
+    "nom": "st-nicolas-cup",
+    "source": "recu/logo-sombre.png",
+    "role": "logo-client",
+    "alt": "TPF St-Nicolas Cup Fribourg",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "03996a36a6653550",
+    "ratio": null,
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "st-nicolas-cup-160.webp",
+      "st-nicolas-cup-320.webp"
+    ],
+    "poids": {
+      "st-nicolas-cup-160.webp": 7146,
+      "st-nicolas-cup-320.webp": 19250
+    },
+    "media": "c.media({ nom: 'st-nicolas-cup', alt: \"TPF St-Nicolas Cup Fribourg\", sizes: '160px' })"
+  },
+  "formation-philo": {
+    "nom": "formation-philo",
+    "source": "recu/derniers-stages-4.jpg",
+    "role": "carte-service",
+    "alt": "Jeune gardienne qui relance le ballon à la main",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1b8006eb54672c26",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 13.6,
+      "l": 100,
+      "h": 81.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 507,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,1 fois (source de 1066 px après recadrage)"
+    ],
+    "fichiers": [
+      "formation-philo-480.webp",
+      "formation-philo-640.webp",
+      "formation-philo-1168.webp"
+    ],
+    "poids": {
+      "formation-philo-480.webp": 26592,
+      "formation-philo-640.webp": 40178,
+      "formation-philo-1168.webp": 91848
+    },
+    "media": "c.media({ nom: 'formation-philo', alt: \"Jeune gardienne qui relance le ballon à la main\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  }
+}

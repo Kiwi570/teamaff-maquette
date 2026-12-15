@@ -1,0 +1,24 @@
+{
+  "nom": "Coup d'envoi",
+  "client": "Team AFF-FFV",
+  "ambiance": "bright, energetic and joyful youth football",
+  "palette": "deep lawn green, chalk white and a small touch of fluorescent yellow",
+  "lumiere": "warm low late-afternoon sun",
+  "matieres": "freshly mown natural grass, white chalk lines, leather ball",
+  "saison": "a clear afternoon",
+  "lieu": "an anonymous football pitch",
+  "sujet": "a youth football training session",
+  "lieux_reels": [
+    "Fribourg",
+    "Sarine",
+    "Singine",
+    "Broye",
+    "St-Léonard",
+    "Fribourg Olympic",
+    "Macolin",
+    "Berne",
+    "Young Boys",
+    "Abbé-Freeley"
+  ],
+  "lieu_du_client": []
+}

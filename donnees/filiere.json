@@ -1,0 +1,17 @@
+{
+  "garcons": [
+    { "cle": "e11", "cat": "E-11", "nom": "Détections", "annees": "", "texte": "Deux tournois de détection, puis une phase 2 pour les sélectionnés." },
+    { "cle": "fe12", "cat": "FE-12", "nom": "Footeco", "annees": "2015", "texte": "Les premiers pôles d'entraînement du Team." },
+    { "cle": "fe13", "cat": "FE-13", "nom": "Footeco", "annees": "2014", "texte": "Une équipe par région du canton." },
+    { "cle": "fe14", "cat": "FE-14", "nom": "Footeco", "annees": "2013", "texte": "Une équipe par région du canton." },
+    { "cle": "m15", "cat": "M15", "nom": "Élite", "annees": "2012", "texte": "Une seule équipe pour tout le canton." },
+    { "cle": "m16", "cat": "M16", "nom": "Élite", "annees": "2011", "texte": "Une seule équipe pour tout le canton." },
+    { "cle": "m18", "cat": "M18", "nom": "Élite", "annees": "2009 et 2010", "texte": "La dernière marche de la formation." }
+  ],
+  "filles": [
+    { "cle": "e11f", "cat": "E-11", "nom": "Détections", "annees": "", "texte": "Les joueuses sont détectées avec les garçons, sur les mêmes tournois." },
+    { "cle": "m14f", "cat": "M14 F", "nom": "Féminin", "annees": "2013 et 2014", "texte": "La première équipe féminine du Team." },
+    { "cle": "m16f", "cat": "M16 F", "nom": "Féminin", "annees": "2011 et 2012", "texte": "Une seule équipe pour tout le canton." },
+    { "cle": "m18f", "cat": "M18 F", "nom": "Féminin", "annees": "2009 et 2010", "texte": "La dernière marche de la formation." }
+  ]
+}

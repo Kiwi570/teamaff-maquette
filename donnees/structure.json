@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SportsOrganization",
+  "name": "Team AFF-FFV",
+  "sport": "Football",
+  "url": "https://teamaff-maquette.vercel.app/",
+  "logo": "https://teamaff-maquette.vercel.app/assets/images/logo-480.webp",
+  "telephone": "+41788452122",
+  "email": "info@teamaff-ffv.ch",
+  "foundingDate": "1996",
+  "slogan": "Un canton, un team, un rêve",
+  "address": { "@type": "PostalAddress", "streetAddress": "Chemin de l'Abbé-Freeley 6", "postalCode": "1700", "addressLocality": "Fribourg", "addressCountry": "CH" },
+  "sameAs": ["https://www.instagram.com/team.aff", "https://www.facebook.com/teamaff1", "https://www.youtube.com/@teamaff-ffv6802", "https://www.tiktok.com/@team.aff"],
+  "description": { "fr": "Structure de formation cantonale des jeunes footballeurs d'élite du canton de Fribourg, créée en 1996, qui représente les 99 clubs de l'Association Fribourgeoise de Football." }
+}
