@@ -1600,5 +1600,76 @@
       "formation-philo-1168.webp": 91848
     },
     "media": "c.media({ nom: 'formation-philo', alt: \"Jeune gardienne qui relance le ballon à la main\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "stages-questions": {
+    "nom": "stages-questions",
+    "source": "recu/girls.jpg",
+    "role": "carte-service",
+    "alt": "Joueuses du stage Girls à l'entraînement sur le synthétique",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c14f04805263aba1",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "stages-questions-480.webp",
+      "stages-questions-640.webp",
+      "stages-questions-1168.webp"
+    ],
+    "poids": {
+      "stages-questions-480.webp": 21714,
+      "stages-questions-640.webp": 34662,
+      "stages-questions-1168.webp": 84278
+    },
+    "media": "c.media({ nom: 'stages-questions', alt: \"Joueuses du stage Girls à l'entraînement sur le synthétique\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
   }
 }

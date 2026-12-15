@@ -1,6 +1,6 @@
 /* Stages net+ FR : prix d'appel, quatre stages, compris dans le prix, calendrier, inscription en trois étapes, questions. */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { periode, heures, prochaines, prix } from '../gabarits/dessins.mjs';
+import { periode, heures, prochaines, prix, ballon } from '../gabarits/dessins.mjs';
 
 export const page = { cle: 'stages', fichier: 'stages', imagePartage: 'stages-ouverture-1280.webp' };
 
@@ -10,7 +10,13 @@ export default (c) => {
   const suivante = prochaines(S.dates)[0];
   const jour = (iso) => Number(iso.slice(8, 10));
   const mois = (iso) => new Intl.DateTimeFormat('fr-FR', { month: 'short', timeZone: 'UTC' }).format(new Date(`${iso}:00Z`)).replace('.', '');
-  const icones = ['chasuble', 'ballon', 'joueur', 'coulisses'];
+  const trait = 'fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"';
+  const pictos = [
+    brut(`<svg viewBox="0 0 32 32"><path d="M10 3 H13 Q16 9 19 3 H22 L25 9 V29 H7 V9 Z" ${trait}/><path d="M12 17 H20 M12 22 H20" ${trait}/></svg>`),
+    ballon('plus'),
+    brut(`<svg viewBox="0 0 32 32"><path d="M5 6 H27 V21 H15 L9 27 V21 H5 Z" ${trait}/><path d="M16 9.5 L17.6 12.8 21.2 13.3 18.6 15.8 19.2 19.3 16 17.6 12.8 19.3 13.4 15.8 10.8 13.3 14.4 12.8 Z" ${trait}/></svg>`),
+    brut(`<svg viewBox="0 0 32 32"><path d="M8 29 V7 Q8 3 12 3 H20 Q24 3 24 7 V29" ${trait}/><path d="M4 29 H28" ${trait}/><circle cx="19.5" cy="17" r="1.6" fill="currentColor"/></svg>`),
+  ];
   return html`
 <section class="s-tete fond-bleu" id="debut">
   <div class="s-tete-grille">
@@ -21,7 +27,7 @@ export default (c) => {
       <p class="s-tete-intro" data-anime>${c.t('stages.tete.texte')}</p>
       <div class="s-tete-actions" data-anime>
         <a class="bouton" href="#calendrier" data-action-principale data-survol="magnetique">${c.t('stages.tete.action')}</a>
-        <p class="s-compte" data-info-cle><span>${c.t('stages.tete.info')}</span> <strong>${type(suivante.type).nom} · ${periode(suivante)}</strong> <em data-compte="${suivante.debut}">${c.t('stages.calendrier.dans')} ${Math.max(0, Math.ceil((new Date(`${suivante.debut}:00+01:00`) - Date.now()) / 864e5))} ${c.t('stages.calendrier.jours')}</em></p>
+        <p class="s-compte" data-info-cle><span>${c.t('stages.tete.info')}</span> <strong>${type(suivante.type).nom} · ${periode(suivante)}</strong> <em data-compte-a-rebours="${suivante.debut}">${c.t('stages.calendrier.dans')} ${Math.max(0, Math.ceil((new Date(`${suivante.debut}:00+01:00`) - Date.now()) / 864e5))} ${c.t('stages.calendrier.jours')}</em></p>
       </div>
     </div>
     ${c.media({ nom: 'stages-ouverture', alt: 'Enfants en chasubles pendant un stage de futsal en salle', priorite: true, classe: 's-tete-media', sizes: '(max-width: 760px) 92vw, 48vw', cadrage: '55% 55%', attrs: 'data-iris-centre data-fx="zoom"' })}
@@ -54,7 +60,7 @@ export default (c) => {
       <p data-anime>${c.t('stages.plus.texte')}</p>
     </div>
     <ul class="plus" data-anime="cascade" data-effet="chasubles" data-visuel>
-      ${S.plus.map((p, i) => html`<li><span class="plus-icone plus-icone--${icones[i]}" aria-hidden="true"></span><h3>${p.titre}</h3><p>${p.texte}</p></li>`)}
+      ${S.plus.map((p, i) => html`<li><span class="plus-picto" aria-hidden="true">${pictos[i]}</span><h3>${p.titre}</h3><p>${p.texte}</p></li>`)}
     </ul>
   </div>
 </section>
@@ -132,7 +138,10 @@ export default (c) => {
 
 <section class="s-faq fond-craie" id="questions">
   <div class="conteneur f-deux">
-    <h2 data-anime="lignes">${c.t('stages.faq.titre')}</h2>
+    <div>
+      <h2 data-anime="lignes">${c.t('stages.faq.titre')}</h2>
+      ${c.media({ nom: 'stages-questions', alt: 'Joueuses du stage Girls à l\'entraînement sur le synthétique', classe: 'f-media', sizes: '(max-width: 760px) 92vw, 44vw', attrs: 'data-fx="parallaxe"' })}
+    </div>
     <div data-anime="cascade">${c.donnees.contenu.faq.map((f) => html`<details class="faq-item"><summary>${f.q}</summary><p>${f.r}</p></details>`)}</div>
   </div>
 </section>

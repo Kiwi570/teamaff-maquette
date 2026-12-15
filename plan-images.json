@@ -266,5 +266,17 @@
   ],
   "beaute": 4,
   "alt": "Jeune gardienne qui relance le ballon à la main"
+ },
+ {
+  "source": "recu/girls.jpg",
+  "nom": "stages-questions",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "cadrage": [
+   50,
+   55
+  ],
+  "beaute": 4,
+  "alt": "Joueuses du stage Girls à l'entraînement sur le synthétique"
  }
 ]

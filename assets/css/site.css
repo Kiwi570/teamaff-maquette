@@ -556,3 +556,63 @@ section.rappel { padding-block: clamp(44px, 6vw, 80px); }
   .k-coord a { font-size: 1.1rem; min-height: 40px; }
   .k-plan { aspect-ratio: 16 / 6; }
 }
+
+/* ======================= v2 ======================= */
+/* Macaron qui tourne sur la photo d'ouverture. */
+.macaron { position: absolute; right: -5%; top: -6%; width: clamp(118px, 12vw, 176px); aspect-ratio: 1; border-radius: 50%; background: var(--chasuble); color: var(--ink); z-index: 3; box-shadow: 0 10px 30px rgba(5, 20, 40, .3); }
+.macaron svg { width: 100%; height: 100%; overflow: visible; }
+.macaron-tour { transform-box: view-box; transform-origin: 100px 100px; }
+.macaron-texte { font-family: var(--police-titres); font-weight: 800; font-size: 19px; fill: var(--ink); color: var(--ink); letter-spacing: .02em; }
+.macaron-annee { font-family: var(--police-titres); font-weight: 900; font-size: 21px; fill: #ffffff; color: #ffffff; }
+@media (max-width: 760px) { .macaron { width: 104px; right: 3%; top: -26px; } }
+
+/* Tir au but : profondeur du but, défi des quatre zones. */
+.tir-fond { vector-effect: non-scaling-stroke; }
+.zone-etiquette::after { content: ''; position: absolute; top: -9px; width: 24px; height: 24px; border-radius: 50%; background: var(--chasuble) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5 10 17 19 7' fill='none' stroke='%230B1B33' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 16px no-repeat; box-shadow: 0 0 0 2px var(--ink); transform: scale(0); transition: transform .35s cubic-bezier(.34, 1.56, .64, 1); pointer-events: none; }
+.zone--hg .zone-etiquette::after, .zone--bg .zone-etiquette::after { right: -9px; }
+.zone--hd .zone-etiquette::after, .zone--bd .zone-etiquette::after { left: -9px; }
+.zone.marquee .zone-etiquette::after { transform: scale(1); }
+.tir-defi { display: grid; justify-items: center; gap: 6px; margin-top: 10px; }
+.tir-defi-titre { margin: 0; font-weight: 600; font-size: .95rem; }
+.tir-compteur { list-style: none; margin: 0; padding: 0; display: flex; gap: 10px; }
+.tir-compteur li { width: 30px; height: 30px; border-radius: 50%; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .7); display: grid; place-items: center; }
+.tir-mini { display: block; width: 26px; height: 26px; transform: scale(0); transition: transform .4s cubic-bezier(.34, 1.56, .64, 1); }
+.tir-compteur li.fait .tir-mini { transform: scale(1); }
+.tir-carton { margin: 0; min-height: 1.5em; font-family: var(--police-titres); font-weight: 800; text-transform: uppercase; font-size: clamp(.9rem, .8rem + .4vw, 1.1rem); color: var(--chasuble); visibility: hidden; text-align: center; }
+.tir-carton.vu-carton { visibility: visible; }
+html:not(.js) .tir-defi, html.secours .tir-defi { display: none; }
+@media (max-height: 820px) and (min-width: 901px) { .tir-consigne { margin-top: 10px; } }
+
+/* Filière : choisis ton année. */
+.annee { margin: 0 0 clamp(28px, 4vw, 44px); padding: clamp(16px, 2vw, 22px); border-radius: 20px; background: #ffffff; }
+.annee-titre { margin: 0 0 10px; font-weight: 600; }
+.annee-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.annee-chips button { min-width: 64px; min-height: 44px; padding: 0 .8em; border-radius: 999px; border: 2px solid color-mix(in srgb, var(--ink) 25%, transparent); background: var(--craie); color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.annee-chips button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #ffffff; }
+.annee-resultat { margin: 12px 0 0; min-height: 3.2em; font-size: 1.02rem; }
+.annee-resultat strong { font-family: var(--police-titres); font-weight: 800; }
+.plot.cible .plot-rond { box-shadow: inset 0 0 0 5px var(--ink), 0 0 0 6px var(--chasuble), 0 0 0 9px var(--ink); }
+html:not(.js) .annee, html.secours .annee { display: none; }
+
+/* Formation : ouverture photo bord à bord à gauche. */
+section.f-tete { padding: var(--entete-h) 0 0 !important; }
+.f-tete-grille { grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); padding-inline: 0; max-width: none; min-height: calc(100svh - var(--entete-h)); align-items: stretch; gap: 0; }
+.f-tete-media { order: -1; aspect-ratio: auto; height: 100%; min-height: 420px; border-radius: 0 0 48px 0; }
+.f-tete-media img { width: 100%; height: 100%; object-fit: cover; object-position: var(--cadrage); }
+.f-tete-texte { align-self: center; padding: clamp(28px, 4vw, 56px) var(--gouttiere) clamp(28px, 4vw, 56px) clamp(28px, 4vw, 64px); }
+@media (max-width: 760px) {
+  .f-tete-grille { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .f-tete-media { order: 2; min-height: 0; aspect-ratio: 4 / 3; border-radius: 0; }
+  .f-tete-texte { padding: 20px var(--gouttiere) 28px; }
+}
+@media (max-height: 640px) and (min-width: 761px) { section.f-tete { padding-top: var(--entete-h) !important; } .f-tete-media { min-height: 0; } }
+
+/* Formation : étiquettes de couleur des filières. */
+.cat-nom { justify-self: start; padding: .15em .7em; border-radius: 999px; font-size: .88rem; }
+.cat-nom--Footeco { background: var(--bleu); color: #ffffff; }
+.cat-nom--Élite { background: var(--chasuble); color: var(--ink); }
+.cat-nom--Féminin { background: var(--encre); color: #ffffff; }
+
+/* Stages : pictogrammes dessinés. */
+.plus-picto { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: var(--chasuble); color: var(--ink); }
+.plus-picto svg { width: 32px; height: 32px; overflow: visible; }

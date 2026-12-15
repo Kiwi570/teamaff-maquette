@@ -54,7 +54,7 @@ export default (c) => {
     <div class="f-colonnes">
       ${['garcons', 'filles'].map((g) => html`<div class="f-col">
         <h3>${c.t(`formation.filieres.${g}`)}</h3>
-        <ol class="categories" data-anime="cascade">${F[g].filter((x) => x.annees).map((x) => html`<li><strong>${x.cat}</strong><span class="cat-nom">${x.nom}</span><span class="cat-annees">${c.t(g === 'filles' ? 'formation.filieres.nees' : 'formation.filieres.nes')} ${x.annees}</span><span class="cat-texte">${x.texte}</span></li>`)}</ol>
+        <ol class="categories" data-anime="cascade">${F[g].filter((x) => x.annees).map((x) => html`<li><strong>${x.cat}</strong><span class="cat-nom cat-nom--${x.nom}">${x.nom}</span><span class="cat-annees">${c.t(g === 'filles' ? 'formation.filieres.nees' : 'formation.filieres.nes')} ${x.annees}</span><span class="cat-texte">${x.texte}</span></li>`)}</ol>
       </div>`)}
     </div>
     <div class="detection" data-anime>

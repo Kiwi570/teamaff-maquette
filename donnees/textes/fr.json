@@ -80,7 +80,8 @@
       "action": "S'inscrire à un stage",
       "info": "Prochain stage",
       "ballon": "Ballon",
-      "alt": "Deux jeunes joueurs se disputent le ballon sur le terrain synthétique pendant un stage"
+      "alt": "Deux jeunes joueurs se disputent le ballon sur le terrain synthétique pendant un stage",
+      "macaron": "DEPUIS 1996 · UN CANTON · UN TEAM · "
     },
     "tir": {
       "surtitre": "Stages net+ FR",
@@ -92,7 +93,9 @@
       "inscrire": "S'inscrire à ce stage",
       "toutes": "Toutes les dates",
       "region": "Le but : quatre zones, quatre stages",
-      "viser": "Tirer dans la zone"
+      "viser": "Tirer dans la zone",
+      "defi": "Défi : marque les 4 zones",
+      "carton": "Carton plein ! Tu connais les quatre stages."
     },
     "filiere": {
       "surtitre": "La filière",
@@ -100,12 +103,16 @@
       "texte": "Chaque catégorie correspond à une année de naissance. Choisis la tienne, et vois où tu peux jouer.",
       "garcons": "Garçons",
       "filles": "Filles",
-      "nes": "Années",
+      "nes": "Né en",
       "saison": "Années de naissance de la saison 2025-2026, d'après la page des essais.",
       "yb": "Young Boys",
       "ybTexte": "Transferts possibles au BSC Young Boys dès la fin des M15.",
       "action": "Postuler pour un essai",
-      "choix": "Choisir la filière"
+      "choix": "Choisir la filière",
+      "annee": "Choisis ton année de naissance",
+      "anneeAide": "Chaque année a sa catégorie : touche la tienne.",
+      "nees": "Née en",
+      "jeunes": "Les plus jeunes commencent par un stage net+ FR, dès 7 ans, puis par les détections E-11."
     },
     "depuis": {
       "titre": "Un seul team pour tout le canton.",

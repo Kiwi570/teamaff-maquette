@@ -1,6 +1,6 @@
 /* Team AFF-FFV · effets propres au projet. Le socle gère l'ouverture, le voile, l'en-tête, les boucles et la bibliothèque
    d'effets (posés par attributs dans les pages). Chaque effet propre porte data-effet="nom-du-plan". */
-import { demarrer, versObjet, boucle, aller } from './socle/index.js?v=1';
+import { demarrer, versObjet, boucle, aller } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -37,8 +37,9 @@ function heroVivant() {
   const respire = photo ? gsap.timeline({ repeat: -1, yoyo: true, paused: true, defaults: { ease: 'sine.inOut' } })
     .fromTo(photo, { scale: 1, rotation: 0 }, { scale: 1.035, rotation: -1.2, duration: 3.2 }, 0)
     .fromTo(img, { scale: 1.02, xPercent: 0 }, { scale: 1.12, xPercent: -3, duration: 3.2 }, 0) : null;
-  ST()?.create({ trigger: '.hero', start: 'top bottom', end: 'bottom top', onToggle: (s) => { if (s.isActive) { jongle.play(); respire?.play(); } else { jongle.pause(); respire?.pause(); } } });
-  if (!document.hidden) { jongle.play(); respire?.play(); }
+  const tour = $('.macaron-tour') ? gsap.to('.macaron-tour', { rotation: -360, svgOrigin: '100 100', duration: 26, ease: 'none', repeat: -1, paused: true }) : null;
+  ST()?.create({ trigger: '.hero', start: 'top bottom', end: 'bottom top', onToggle: (s) => { if (s.isActive) { jongle.play(); respire?.play(); tour?.play(); } else { jongle.pause(); respire?.pause(); tour?.pause(); } } });
+  if (!document.hidden) { jongle.play(); respire?.play(); tour?.play(); }
 }
 
 /* ---------- Le moment : le tir au but ---------- */
@@ -49,6 +50,27 @@ function tirAuBut() {
   const maille = $('.tir-maille', sec), msg = $('.tir-butmsg', sec), but = $('.tir-but', sec);
   const zones = $$('.zone', sec), fiches = $$('.fiche', sec);
   let premierGeste = false, enVol = false, derniere = null;
+  const marquees = new Set(), carton = $('.tir-carton', sec);
+  const marquer = (zone) => {
+    zone.classList.add('marquee');
+    const cle = zone.dataset.stage;
+    if (marquees.has(cle)) return;
+    marquees.add(cle);
+    $(`.tir-compteur [data-compte="${cle}"]`, sec)?.classList.add('fait');
+    if (marquees.size === 4 && carton) {
+      carton.classList.add('vu-carton');
+      gsap.fromTo(carton, { scale: 0.6 }, { scale: 1, duration: 0.5, ease: 'back.out(2.6)' });
+      gsap.fromTo($$('.tir-compteur li', sec), { y: 0 }, { y: -12, duration: 0.25, yoyo: true, repeat: 3, stagger: 0.06, ease: 'power2.out', delay: 0.4 });
+    }
+  };
+  /* Sur téléphone, la fiche est sous le but : on descend juste assez pour la voir en entier. */
+  const voirFiche = () => {
+    if (!window.matchMedia('(max-width: 900px)').matches) return;
+    const f = $('.fiche.actif', sec); if (!f) return;
+    const r = f.getBoundingClientRect(), barres = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--barres-h')) || 0;
+    const bas = window.innerHeight - barres - 12;
+    if (r.bottom > bas) aller(window.scrollY + r.bottom - bas);
+  };
 
   /* Démonstration : le ballon sautille sur le point de penalty jusqu'au premier geste, puis plus jamais. */
   const demo = gsap.timeline({ repeat: -1, paused: true, repeatDelay: 0.5 })
@@ -89,7 +111,8 @@ function tirAuBut() {
       .add(() => zone.classList.add('touchee'), 0.55)
       .fromTo(maille, { scale: 1 }, { scale: 1.07, duration: 0.12, yoyo: true, repeat: 1, ease: 'power2.out' }, 0.55)
       .fromTo(msg, { scale: 0.4, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.35, ease: 'back.out(2.4)' }, 0.58)
-      .add(() => montrer(zone.dataset.stage), 0.7)
+      .add(() => { montrer(zone.dataset.stage); marquer(zone); }, 0.7)
+      .add(voirFiche, 1.25)
       .to(msg, { autoAlpha: 0, duration: 0.3 }, 1.45)
       .to(ballon, { opacity: 0, duration: 0.2 }, 1.35)
       .set(ballon, { x: 0, y: 0, scale: 1, rotation: 0 }, 1.6)
@@ -143,12 +166,35 @@ function filiere() {
     const n = Math.round(progres * plots.length + 0.25);
     plots.forEach((p, i) => p.classList.toggle('allume', i < n));
   };
+  /* Choisis ton année : la catégorie de la saison, le plot qui s'allume. */
+  const bloc = $('.annee', sec), resultat = $('.annee-resultat', sec), infos = $('[data-jeunes]', sec);
+  let annee = null;
+  const genre = () => (boutons.find((b) => b.getAttribute('aria-pressed') === 'true')?.dataset.filiere || 'garcons');
+  const majAnnee = () => {
+    if (!bloc || annee == null) return;
+    const g = genre(), liste = JSON.parse(bloc.dataset[g] || '[]'), x = liste.find((y) => y[0] === annee);
+    const w = wraps.find((v) => v.dataset.piste === g);
+    $$('.plot', sec).forEach((p) => p.classList.remove('cible'));
+    resultat.replaceChildren();
+    if (x) {
+      const fort = document.createElement('strong'); fort.textContent = `${x[1]} · ${x[2]}`;
+      resultat.append(`${g === 'filles' ? infos.dataset.nee : infos.dataset.ne}\u00a0${annee}\u00a0: `, fort, ` · ${x[3]}`);
+      $(`.plot[data-cat="${x[1]}"]`, w)?.classList.add('cible');
+    } else resultat.textContent = infos.dataset.jeunes;
+    if (gsap) gsap.fromTo(resultat, { y: 8, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.35, ease: 'power2.out' });
+  };
+  $$('[data-annee]', sec).forEach((b) => b.addEventListener('click', () => {
+    annee = Number(b.dataset.annee);
+    $$('[data-annee]', sec).forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    majAnnee();
+  }));
   boutons.forEach((b) => b.addEventListener('click', () => {
     boutons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     wraps.forEach((w) => w.toggleAttribute('data-inactif', w.dataset.piste !== b.dataset.filiere));
     appliquer();
     const nouvelle = wraps.find((w) => !w.hasAttribute('data-inactif'));
     if (gsap && nouvelle) gsap.fromTo($$('.plot', nouvelle), { y: 18 }, { y: 0, duration: 0.45, stagger: 0.05, ease: 'power3.out' });
+    majAnnee();
     ST()?.refresh();
   }));
   if (!ST()) { progres = 1; appliquer(); return; }
@@ -240,8 +286,8 @@ function stages() {
     else if (debut <= maintenant) st.textContent = 'En cours';
     else { const j = Math.ceil((debut - maintenant) / 864e5); st.textContent = `Dans ${j} jours`; }
   });
-  const compte = $('[data-compte]');
-  if (compte) { const j = Math.max(0, Math.ceil((heure(compte.dataset.compte) - maintenant) / 864e5)); compte.textContent = `Dans ${j} jours`; }
+  const compte = $('[data-compte-a-rebours]');
+  if (compte) { const j = Math.max(0, Math.ceil((heure(compte.dataset.compteARebours) - maintenant) / 864e5)); compte.textContent = `Dans ${j} jours`; }
   if (!form) return;
   const select = $('#i-date', form), recapStage = $('[data-recap-stage]'), recapPrix = $('[data-recap-prix]');
   const etapes = $$('.etape', form), puces = $$('.insc-etapes li');

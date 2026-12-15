@@ -1,17 +1,14 @@
 {
- "id": "20261215-021942-complet-cible-partiel",
- "date": "2026-12-15T01:20:49.326Z",
- "date_locale": "2026-12-15T02:20:49+01:00",
+ "id": "20261215-074436-complet",
+ "date": "2026-12-15T07:06:13.024Z",
+ "date_locale": "2026-12-15T08:06:13+01:00",
  "niveau": "complet",
- "pages": "/",
- "etapes": [
-  "fichiers",
-  "mesures"
- ],
- "version": "1",
+ "pages": "toutes",
+ "etapes": "toutes",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 2,
- "nonLances": 0,
+ "aRegarder": 12,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/unbounded-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Unbounded';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Unbounded secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument secours';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#0B4A8F">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -115,7 +115,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="s-tete-intro" data-anime>Basic, Gardiens, Girls et Futsal : des stages pour les 7 à 15 ans, conçus par les responsables du Team AFF-FFV et encadrés par des éducateurs diplômés.</p>
       <div class="s-tete-actions" data-anime>
         <a class="bouton" href="#calendrier" data-action-principale data-survol="magnetique">Choisir une date</a>
-        <p class="s-compte" data-info-cle><span>Prochain stage</span> <strong>Gardiens · du mardi 30 mars au jeudi 1er avril 2027</strong> <em data-compte="2027-03-30T08:00">Dans 106 jours</em></p>
+        <p class="s-compte" data-info-cle><span>Prochain stage</span> <strong>Gardiens · du mardi 30 mars au jeudi 1er avril 2027</strong> <em data-compte-a-rebours="2027-03-30T08:00">Dans 106 jours</em></p>
       </div>
     </div>
     <figure class="media s-tete-media" data-prioritaire data-iris-centre data-fx="zoom" style="--cadrage:55% 55%">
@@ -196,7 +196,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p data-anime>Les séances sont supervisées par les scouts du Team AFF-FFV.</p>
     </div>
     <ul class="plus" data-anime="cascade" data-effet="chasubles" data-visuel>
-      <li><span class="plus-icone plus-icone--chasuble" aria-hidden="true"></span><h3>Équipement officiel</h3><p>Chaque enfant reçoit un équipement officiel du Team AFF-FFV.</p></li><li><span class="plus-icone plus-icone--ballon" aria-hidden="true"></span><h3>Matériel officiel</h3><p>Ballons, plots et buts du centre de formation, mis à disposition.</p></li><li><span class="plus-icone plus-icone--joueur" aria-hidden="true"></span><h3>Joueurs du Team</h3><p>Des conseils de joueurs du Team AFF-FFV pendant la semaine.</p></li><li><span class="plus-icone plus-icone--coulisses" aria-hidden="true"></span><h3>Les coulisses</h3><p>La découverte des coulisses de l&#39;installation.</p></li>
+      <li><span class="plus-picto" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M10 3 H13 Q16 9 19 3 H22 L25 9 V29 H7 V9 Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17 H20 M12 22 H20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Équipement officiel</h3><p>Chaque enfant reçoit un équipement officiel du Team AFF-FFV.</p></li><li><span class="plus-picto" aria-hidden="true"><svg class="ballon-svg" viewBox="-50 -50 100 100" aria-hidden="true" focusable="false"><defs><clipPath id="clip-plus"><circle r="47"/></clipPath></defs><circle r="47" fill="#ffffff"/><g clip-path="url(#clip-plus)" fill="#0E1A13" stroke="#0E1A13" stroke-width="2.2" stroke-linejoin="round"><polygon points="0.0,-15.0 14.3,-4.6 8.8,12.1 -8.8,12.1 -14.3,-4.6"/><line x1="0.0" y1="-15.0" x2="0.0" y2="-38.0" fill="none"/><polygon points="0.0,-37.0 -12.4,-46.0 -7.6,-60.5 7.6,-60.5 12.4,-46.0"/><line x1="14.3" y1="-4.6" x2="36.1" y2="-11.7" fill="none"/><polygon points="35.2,-11.4 39.9,-26.0 55.2,-26.0 59.9,-11.4 47.6,-2.5"/><line x1="8.8" y1="12.1" x2="22.3" y2="30.7" fill="none"/><polygon points="21.7,29.9 37.0,29.9 41.8,44.5 29.4,53.5 17.0,44.5"/><line x1="-8.8" y1="12.1" x2="-22.3" y2="30.7" fill="none"/><polygon points="-21.7,29.9 -17.0,44.5 -29.4,53.5 -41.8,44.5 -37.0,29.9"/><line x1="-14.3" y1="-4.6" x2="-36.1" y2="-11.7" fill="none"/><polygon points="-35.2,-11.4 -47.6,-2.5 -59.9,-11.4 -55.2,-26.0 -39.9,-26.0"/></g><circle r="47" fill="none" stroke="#0E1A13" stroke-width="3"/></svg></span><h3>Matériel officiel</h3><p>Ballons, plots et buts du centre de formation, mis à disposition.</p></li><li><span class="plus-picto" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 6 H27 V21 H15 L9 27 V21 H5 Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 9.5 L17.6 12.8 21.2 13.3 18.6 15.8 19.2 19.3 16 17.6 12.8 19.3 13.4 15.8 10.8 13.3 14.4 12.8 Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Joueurs du Team</h3><p>Des conseils de joueurs du Team AFF-FFV pendant la semaine.</p></li><li><span class="plus-picto" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 29 V7 Q8 3 12 3 H20 Q24 3 24 7 V29" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 29 H28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19.5" cy="17" r="1.6" fill="currentColor"/></svg></span><h3>Les coulisses</h3><p>La découverte des coulisses de l&#39;installation.</p></li>
     </ul>
   </div>
 </section>
@@ -233,7 +233,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <p class="date-faits">7–12 ans · 5 jours · 60 places au plus</p>
         </div>
         <p class="date-prix" data-prix>CHF 320.–</p>
-        <p class="date-statut"><span class="statut" data-statut>Dans 245 jours</span></p>
+        <p class="date-statut"><span class="statut" data-statut>Dans 244 jours</span></p>
         <a class="bouton bouton--petit" href="?stage=basic&date=basic-ete-2027#inscription" data-choisir="basic" data-date="basic-ete-2027" data-sans-transition aria-label="Choisir : Basic · Été 2027">Choisir</a>
       </li><li class="date" data-debut="2027-10-18T09:00" data-fin="2027-10-20T12:00">
         <p class="date-jour"><strong>18</strong><span>oct</span></p>
@@ -331,7 +331,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="s-faq fond-craie" id="questions">
   <div class="conteneur f-deux">
-    <h2 data-anime="lignes">Questions pratiques.</h2>
+    <div>
+      <h2 data-anime="lignes">Questions pratiques.</h2>
+      <figure class="media f-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stages-questions-1168.webp" srcset="/assets/images/stages-questions-480.webp 480w, /assets/images/stages-questions-640.webp 640w, /assets/images/stages-questions-1168.webp 1168w" sizes="(max-width: 760px) 92vw, 44vw" alt="Joueuses du stage Girls à l&#39;entraînement sur le synthétique" width="1168" height="778" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
     <div data-anime="cascade"><details class="faq-item"><summary>Qui peut participer ?</summary><p>Les stages Basic et Girls s&#39;adressent aux enfants de 7 à 12 ans ; les stages Gardiens et Futsal, aux 7 à 15 ans. Le stage Girls est réservé aux filles.</p></details><details class="faq-item"><summary>Où se passent les stages ?</summary><p>Au centre de formation du Team AFF-FFV, à Fribourg.</p></details><details class="faq-item"><summary>Qu&#39;est-ce qui est compris ?</summary><p>Le prix est tout compris : équipement officiel du Team AFF-FFV, matériel officiel, conseils de joueurs du Team et découverte des coulisses de l&#39;installation.</p></details><details class="faq-item"><summary>Qui encadre les enfants ?</summary><p>Les séances sont conçues par les responsables du Team AFF-FFV avec l&#39;encadrement technique, menées par une équipe d&#39;éducateurs diplômés et supervisées par les scouts du Team.</p></details><details class="faq-item"><summary>Combien de places ?</summary><p>60 inscriptions au plus pour le stage Basic, 30 pour les stages Gardiens et Girls, 20 pour le stage Futsal.</p></details></div>
   </div>
 </section>
